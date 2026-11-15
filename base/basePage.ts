@@ -6,11 +6,30 @@ import {
   type Page,
   type Locator,
 } from "@playwright/test";
+import logger from "../utils/logger";
 
 type AriaRole = Parameters<Page["getByRole"]>[0];
 
 export class BasePage {
   constructor(protected readonly page: Page) {}
+
+  private async executeAction<T>(
+    actionName: string,
+    locator: Locator,
+    action: () => Promise<T>,
+  ): Promise<T> {
+    try {
+      return await action();
+    } catch (error) {
+      logger.error(
+        `${actionName} failed -> ${locator.toString()}. Error: ${
+          error instanceof Error ? error.message : String(error)
+        }`,
+      );
+
+      throw error;
+    }
+  }
 
   getByRole(role: AriaRole, name?: string | RegExp, exact?: boolean): Locator {
     return this.page.getByRole(role, { name, exact });
@@ -68,11 +87,11 @@ export class BasePage {
   // 常用操作
 
   async click(locator: Locator): Promise<void> {
-    await locator.click();
+    return this.executeAction("Click", locator, () => locator.click());
   }
 
-  async fill(locator: Locator, text: string): Promise<void> {
-    await locator.fill(text);
+  async fill(locator: Locator, value: string): Promise<void> {
+    return this.executeAction("Fill", locator, () => locator.fill(value));
   }
 
   async check(locator: Locator): Promise<void> {
@@ -85,6 +104,11 @@ export class BasePage {
 
   async press(locator: Locator, key: string): Promise<void> {
     await locator.press(key);
+  }
+
+  //选中文本
+  async selectText(locator: Locator): Promise<void> {
+    await locator.selectText();
   }
 
   async selectByValue(locator: Locator, key: string): Promise<void> {
@@ -118,6 +142,10 @@ export class BasePage {
   //文案提取
   getTextContent(locator: Locator): ReturnType<Locator["textContent"]> {
     return locator.textContent();
+  }
+
+  getInnerText(locator: Locator): ReturnType<Locator["innerText"]> {
+    return locator.innerText();
   }
 
   getAllTextContents(locator: Locator): ReturnType<Locator["allTextContents"]> {
@@ -211,6 +239,18 @@ export class BasePage {
     }
 
     await expect(locator).toBeChecked({ checked });
+  }
+
+  async asserttoBeVisible(
+    locator: Locator,
+    option: boolean = false,
+  ): Promise<void> {
+    if (option) {
+      await expect.soft(locator).toBeVisible();
+      return;
+    }
+
+    await expect(locator).toBeVisible();
   }
 
   async assertHaveText(

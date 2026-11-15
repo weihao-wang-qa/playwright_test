@@ -1,5 +1,6 @@
 import { test as base, Page } from "@playwright/test";
 import { LoginPage } from "../pages/loginPage";
+import logger from "../utils/logger";
 
 type UiFixtures = {
   loggedInPage: Page;
@@ -19,6 +20,7 @@ export const test = base.extend<UiFixtures>({
     // 2. 执行登录
     await loginPage.login(email, password);
 
+    logger.info("========== Login Fixture Completed ==========");
     // 3. 将登录后的 Page 提供给测试用例
     await use(page);
   },

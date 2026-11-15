@@ -1,0 +1,14 @@
+[
+  {
+    "email": "abc@gmail.com",
+    "expected": "Yes"
+  },
+  {
+    "email": "abc@163.com",
+    "expected": "Yes"
+  },
+  {
+    "email": "abc123",
+    "expected": "No"
+  }
+]
