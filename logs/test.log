@@ -23,3 +23,237 @@
 2026-11-15 18:49:08 INFO inputEmailAfterClear is : 
 2026-11-15 18:49:08 INFO validMessage is : Email valid: Yes
 2026-11-15 18:49:08 INFO ========== abc@gmail.com Test Completed ==========
+2026-11-15 21:56:18 INFO ========== Login Success ==========
+2026-11-15 21:56:18 INFO ========== Login Fixture Completed ==========
+2026-11-15 21:56:18 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 21:56:18 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 21:56:19 INFO inputEmail is : abc@gmail.com
+2026-11-15 21:56:19 INFO inputEmailAfterClear is : 
+2026-11-15 21:56:19 INFO validMessage is : Email valid: Yes
+2026-11-15 21:56:19 INFO ========== abc@gmail.com Test Completed ==========
+2026-11-15 22:12:18 INFO ========== Login Success ==========
+2026-11-15 22:12:18 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:12:18 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 22:12:18 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 22:12:19 INFO inputEmail is : abc@gmail.com
+2026-11-15 22:12:19 INFO inputEmailAfterClear is : 
+2026-11-15 22:12:31 ERROR GetInnerText failed -> getByTestId('email-validation1'). Error: locator.innerText: Test timeout of 15000ms exceeded.
+Call log:
+[2m  - waiting for getByTestId('email-validation1')[22m
+
+2026-11-15 22:28:35 INFO ========== Login Success ==========
+2026-11-15 22:28:35 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:28:35 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 22:28:35 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 22:28:36 INFO inputEmail is : abc@gmail.com
+2026-11-15 22:28:37 INFO inputEmailAfterClear is : 
+2026-11-15 22:28:48 ERROR GetInnerText failed -> getByTestId('email-validation1'). Error: locator.innerText: Test timeout of 15000ms exceeded.
+Call log:
+[2m  - waiting for getByTestId('email-validation1')[22m
+
+2026-11-15 22:29:44 INFO ========== Login Success ==========
+2026-11-15 22:29:44 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:29:44 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 22:29:44 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 22:29:44 INFO inputEmail is : abc@gmail.com
+2026-11-15 22:29:44 INFO inputEmailAfterClear is : 
+2026-11-15 22:29:45 INFO validMessage is : Email valid: Yes
+2026-11-15 22:29:45 INFO ========== abc@gmail.com Test Completed ==========
+2026-11-15 22:31:43 INFO ========== Login Success ==========
+2026-11-15 22:31:43 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:31:43 INFO ========== abc123 Test Started ==========
+2026-11-15 22:31:43 INFO Scenario: Email validation abc123
+2026-11-15 22:31:43 INFO ========== Login Success ==========
+2026-11-15 22:31:43 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:31:43 INFO ========== abc@163.com Test Started ==========
+2026-11-15 22:31:43 INFO Scenario: Email validation abc@163.com
+2026-11-15 22:31:44 INFO inputEmail is : abc123
+2026-11-15 22:31:44 INFO inputEmail is : abc@163.com
+2026-11-15 22:31:44 INFO inputEmailAfterClear is : 
+2026-11-15 22:31:45 INFO inputEmailAfterClear is : 
+2026-11-15 22:31:45 INFO validMessage is : Email valid: Yes
+2026-11-15 22:31:45 INFO ========== abc@163.com Test Completed ==========
+2026-11-15 22:31:45 INFO validMessage is : Email valid: No
+2026-11-15 22:31:45 INFO ========== abc123 Test Completed ==========
+2026-11-15 22:31:45 INFO ========== Login Success ==========
+2026-11-15 22:31:45 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:31:45 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 22:31:45 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 22:31:45 INFO inputEmail is : abc@gmail.com
+2026-11-15 22:31:46 INFO inputEmailAfterClear is : 
+2026-11-15 22:31:46 INFO validMessage is : Email valid: Yes
+2026-11-15 22:31:46 INFO ========== abc@gmail.com Test Completed ==========
+2026-11-15 22:46:25 INFO ========== Login Success ==========
+2026-11-15 22:46:25 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:46:25 INFO ========== abc123 Test Started ==========
+2026-11-15 22:46:25 INFO Scenario: Email validation abc123
+2026-11-15 22:46:26 INFO ========== Login Success ==========
+2026-11-15 22:46:26 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:46:26 INFO ========== abc@163.com Test Started ==========
+2026-11-15 22:46:26 INFO Scenario: Email validation abc@163.com
+2026-11-15 22:46:26 INFO inputEmail is : abc123
+2026-11-15 22:46:26 INFO inputEmailAfterClear is : 
+2026-11-15 22:46:26 INFO validMessage is : Email valid: No
+2026-11-15 22:46:26 INFO ========== abc123 Test Completed ==========
+2026-11-15 22:46:27 INFO inputEmail is : abc@163.com
+2026-11-15 22:46:27 INFO inputEmailAfterClear is : 
+2026-11-15 22:46:27 INFO validMessage is : Email valid: Yes
+2026-11-15 22:46:27 INFO ========== abc@163.com Test Completed ==========
+2026-11-15 22:57:42 INFO ========== Login Success ==========
+2026-11-15 22:57:42 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:57:44 INFO ========== Login Success ==========
+2026-11-15 22:57:44 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:57:44 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 22:57:44 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 22:57:45 INFO inputEmail is : abc@gmail.com
+2026-11-15 22:57:45 INFO ========== Login Success ==========
+2026-11-15 22:57:45 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:57:45 INFO ========== abc123 Test Started ==========
+2026-11-15 22:57:45 INFO Scenario: Email validation abc123
+2026-11-15 22:57:45 INFO ========== Login Success ==========
+2026-11-15 22:57:45 INFO ========== Login Fixture Completed ==========
+2026-11-15 22:57:45 INFO ========== abc@163.com Test Started ==========
+2026-11-15 22:57:45 INFO Scenario: Email validation abc@163.com
+2026-11-15 22:57:45 INFO inputEmailAfterClear is : 
+2026-11-15 22:57:45 INFO validMessage is : Email valid: Yes
+2026-11-15 22:57:45 INFO ========== abc@gmail.com Test Completed ==========
+2026-11-15 22:57:46 INFO inputEmail is : abc@163.com
+2026-11-15 22:57:46 INFO inputEmailAfterClear is : 
+2026-11-15 22:57:46 INFO validMessage is : Email valid: Yes
+2026-11-15 22:57:46 INFO ========== abc@163.com Test Completed ==========
+2026-11-15 22:57:46 INFO inputEmail is : abc123
+2026-11-15 22:57:46 INFO inputEmailAfterClear is : 
+2026-11-15 22:57:46 INFO validMessage is : Email valid: No
+2026-11-15 22:57:46 INFO ========== abc123 Test Completed ==========
+2026-11-15 23:00:51 INFO ========== Login Success ==========
+2026-11-15 23:00:51 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:00:51 INFO ========== Login Success ==========
+2026-11-15 23:00:51 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:00:51 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 23:00:51 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 23:00:52 INFO inputEmail is : abc@gmail.com
+2026-11-15 23:00:53 INFO inputEmailAfterClear is : 
+2026-11-15 23:00:56 INFO ========== Login Success ==========
+2026-11-15 23:00:56 INFO ========== Login Success ==========
+2026-11-15 23:00:56 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:00:56 INFO ========== abc@163.com Test Started ==========
+2026-11-15 23:00:56 INFO Scenario: Email validation abc@163.com
+2026-11-15 23:00:56 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:00:56 INFO ========== abc123 Test Started ==========
+2026-11-15 23:00:56 INFO Scenario: Email validation abc123
+2026-11-15 23:00:56 INFO inputEmail is : abc@163.com
+2026-11-15 23:00:56 INFO inputEmail is : abc123
+2026-11-15 23:00:56 INFO inputEmailAfterClear is : 
+2026-11-15 23:00:56 INFO inputEmailAfterClear is : 
+2026-11-15 23:00:56 INFO validMessage is : Email valid: Yes
+2026-11-15 23:00:57 INFO ========== abc@163.com Test Completed ==========
+2026-11-15 23:00:57 INFO validMessage is : Email valid: No
+2026-11-15 23:00:57 INFO ========== abc123 Test Completed ==========
+2026-11-15 23:01:03 ERROR GetInnerText failed -> getByTestId('email-validation'). Error: locator.innerText: Test timeout of 15000ms exceeded.
+Call log:
+[2m  - waiting for getByTestId('email-validation')[22m
+
+2026-11-15 23:03:49 INFO ========== Login Success ==========
+2026-11-15 23:03:49 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:03:49 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 23:03:49 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 23:03:49 INFO ========== Login Success ==========
+2026-11-15 23:03:49 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:03:50 INFO inputEmail is : abc@gmail.com
+2026-11-15 23:03:50 INFO inputEmailAfterClear is : 
+2026-11-15 23:03:50 INFO validMessage is : Email valid: Yes
+2026-11-15 23:03:50 INFO ========== abc@gmail.com Test Completed ==========
+2026-11-15 23:03:52 INFO ========== Login Success ==========
+2026-11-15 23:03:52 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:03:52 INFO ========== abc@163.com Test Started ==========
+2026-11-15 23:03:52 INFO Scenario: Email validation abc@163.com
+2026-11-15 23:03:52 INFO inputEmail is : abc@163.com
+2026-11-15 23:03:52 INFO inputEmailAfterClear is : 
+2026-11-15 23:03:52 INFO validMessage is : Email valid: Yes
+2026-11-15 23:03:53 INFO ========== abc@163.com Test Completed ==========
+2026-11-15 23:03:53 INFO ========== Login Success ==========
+2026-11-15 23:03:53 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:03:53 INFO ========== abc123 Test Started ==========
+2026-11-15 23:03:53 INFO Scenario: Email validation abc123
+2026-11-15 23:03:54 INFO inputEmail is : abc123
+2026-11-15 23:03:54 INFO inputEmailAfterClear is : 
+2026-11-15 23:03:54 INFO validMessage is : Email valid: No
+2026-11-15 23:03:54 INFO ========== abc123 Test Completed ==========
+2026-11-15 23:06:21 INFO ========== Login Success ==========
+2026-11-15 23:06:21 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:06:21 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 23:06:21 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 23:06:21 INFO ========== Login Success ==========
+2026-11-15 23:06:21 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:06:23 INFO ========== Login Success ==========
+2026-11-15 23:06:23 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:06:23 INFO ========== abc@163.com Test Started ==========
+2026-11-15 23:06:23 INFO Scenario: Email validation abc@163.com
+2026-11-15 23:06:24 INFO ========== Login Success ==========
+2026-11-15 23:06:24 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:06:24 INFO ========== abc123 Test Started ==========
+2026-11-15 23:06:24 INFO Scenario: Email validation abc123
+2026-11-15 23:06:24 INFO inputEmail is : abc@163.com
+2026-11-15 23:06:24 INFO inputEmailAfterClear is : 
+2026-11-15 23:06:24 INFO validMessage is : Email valid: Yes
+2026-11-15 23:06:24 INFO ========== abc@163.com Test Completed ==========
+2026-11-15 23:06:25 INFO inputEmail is : abc123
+2026-11-15 23:06:25 INFO inputEmailAfterClear is : 
+2026-11-15 23:06:25 INFO validMessage is : Email valid: No
+2026-11-15 23:06:25 INFO ========== abc123 Test Completed ==========
+2026-11-15 23:06:33 ERROR Fill failed -> getByLabel('Basic Input'). Error: locator.fill: Test timeout of 15000ms exceeded.
+Call log:
+[2m  - waiting for getByLabel('Basic Input')[22m
+
+2026-11-15 23:09:46 INFO ========== Login Success ==========
+2026-11-15 23:09:46 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:09:46 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 23:09:46 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 23:09:47 INFO inputEmail is : abc@gmail.com
+2026-11-15 23:09:47 INFO inputEmailAfterClear is : 
+2026-11-15 23:09:47 INFO ========== Login Success ==========
+2026-11-15 23:09:47 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:09:47 INFO validMessage is : Email valid: Yes
+2026-11-15 23:09:47 INFO ========== abc@gmail.com Test Completed ==========
+2026-11-15 23:09:49 INFO ========== Login Success ==========
+2026-11-15 23:09:49 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:09:49 INFO ========== abc@163.com Test Started ==========
+2026-11-15 23:09:49 INFO Scenario: Email validation abc@163.com
+2026-11-15 23:09:49 INFO ========== Login Success ==========
+2026-11-15 23:09:49 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:09:49 INFO ========== abc123 Test Started ==========
+2026-11-15 23:09:49 INFO Scenario: Email validation abc123
+2026-11-15 23:09:50 INFO inputEmail is : abc123
+2026-11-15 23:09:50 INFO inputEmailAfterClear is : 
+2026-11-15 23:09:50 INFO validMessage is : Email valid: No
+2026-11-15 23:09:50 INFO ========== abc123 Test Completed ==========
+2026-11-15 23:09:50 INFO inputEmail is : abc@163.com
+2026-11-15 23:09:51 INFO inputEmailAfterClear is : 
+2026-11-15 23:09:51 INFO validMessage is : Email valid: Yes
+2026-11-15 23:09:51 INFO ========== abc@163.com Test Completed ==========
+2026-11-15 23:13:27 INFO ========== Login Success ==========
+2026-11-15 23:13:27 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:13:27 INFO ========== Login Success ==========
+2026-11-15 23:13:27 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:13:27 INFO ========== abc@gmail.com Test Started ==========
+2026-11-15 23:13:27 INFO Scenario: Email validation abc@gmail.com
+2026-11-15 23:13:30 INFO ========== Login Success ==========
+2026-11-15 23:13:30 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:13:30 INFO ========== abc@163.com Test Started ==========
+2026-11-15 23:13:30 INFO Scenario: Email validation abc@163.com
+2026-11-15 23:13:31 INFO ========== Login Success ==========
+2026-11-15 23:13:31 INFO ========== Login Fixture Completed ==========
+2026-11-15 23:13:31 INFO ========== abc123 Test Started ==========
+2026-11-15 23:13:31 INFO Scenario: Email validation abc123
+2026-11-15 23:13:31 INFO inputEmail is : abc@163.com
+2026-11-15 23:13:31 INFO inputEmailAfterClear is : 
+2026-11-15 23:13:32 INFO validMessage is : Email valid: Yes
+2026-11-15 23:13:32 INFO ========== abc@163.com Test Completed ==========
+2026-11-15 23:13:32 INFO inputEmail is : abc123
+2026-11-15 23:13:32 INFO inputEmailAfterClear is : 
+2026-11-15 23:13:32 INFO validMessage is : Email valid: No
+2026-11-15 23:13:32 INFO ========== abc123 Test Completed ==========
+2026-11-15 23:13:39 ERROR Fill failed -> getByLabel('Basic Input'). Error: locator.fill: Test timeout of 15000ms exceeded.
+Call log:
+[2m  - waiting for getByLabel('Basic Input')[22m
+

@@ -7,6 +7,18 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 
+# Test reports and generated artifacts
+/allure-results/
+/allure-report/
+/logs/
+/screenshots/
+/videos/
+/traces/
+
+# Log files
+*.log
+*.log.*
+
 # Environment variables
 .env
 .env.*
