@@ -95,36 +95,42 @@ export class BasePage {
   }
 
   async check(locator: Locator): Promise<void> {
-    await locator.check();
+    return this.executeAction("Check", locator, () => locator.check());
   }
 
   async uncheck(locator: Locator): Promise<void> {
-    await locator.uncheck();
+    return this.executeAction("Uncheck", locator, () => locator.uncheck());
   }
 
   async press(locator: Locator, key: string): Promise<void> {
-    await locator.press(key);
+    return this.executeAction("Press", locator, () => locator.press(key));
   }
 
   //选中文本
   async selectText(locator: Locator): Promise<void> {
-    await locator.selectText();
+    return this.executeAction("SelectText", locator, () =>
+      locator.selectText(),
+    );
   }
 
-  async selectByValue(locator: Locator, key: string): Promise<void> {
-    await locator.selectOption(key);
+  async selectByValue(locator: Locator, value: string): Promise<void> {
+    await this.executeAction("SelectByValue", locator, () =>
+      locator.selectOption({ value }),
+    );
   }
 
   async selectByText(locator: Locator, label: string): Promise<void> {
-    await locator.selectOption({ label });
+    await this.executeAction("SelectByText", locator, () =>
+      locator.selectOption({ label }),
+    );
   }
 
   async hover(locator: Locator): Promise<void> {
-    await locator.hover();
+    return this.executeAction("Hover", locator, () => locator.hover());
   }
 
   async clear(locator: Locator): Promise<void> {
-    await locator.clear();
+    return this.executeAction("Clear", locator, () => locator.clear());
   }
 
   waitForLocator(
@@ -140,27 +146,34 @@ export class BasePage {
   }
 
   //文案提取
-  getTextContent(locator: Locator): ReturnType<Locator["textContent"]> {
-    return locator.textContent();
+  getTextContent(locator: Locator): Promise<string | null> {
+    return this.executeAction("GetTextContent", locator, () =>
+      locator.textContent(),
+    );
   }
 
-  getInnerText(locator: Locator): ReturnType<Locator["innerText"]> {
-    return locator.innerText();
+  getInnerText(locator: Locator): Promise<string> {
+    return this.executeAction("GetInnerText", locator, () =>
+      locator.innerText(),
+    );
   }
 
   getAllTextContents(locator: Locator): ReturnType<Locator["allTextContents"]> {
-    return locator.allTextContents();
+    return this.executeAction("GetAllTextContents", locator, () =>
+      locator.allTextContents(),
+    );
   }
 
-  getInputValue(locator: Locator): ReturnType<Locator["inputValue"]> {
-    return locator.inputValue();
+  getInputValue(locator: Locator): Promise<string> {
+    return this.executeAction("GetInputValue", locator, () =>
+      locator.inputValue(),
+    );
   }
 
-  getAttribute(
-    locator: Locator,
-    name: string,
-  ): ReturnType<Locator["getAttribute"]> {
-    return locator.getAttribute(name);
+  getAttribute(locator: Locator, name: string): Promise<string | null> {
+    return this.executeAction("GetAttribute", locator, () =>
+      locator.getAttribute(name),
+    );
   }
 
   getPageTitle(): ReturnType<Page["title"]> {
@@ -172,46 +185,84 @@ export class BasePage {
     locator: Locator,
     files: string | string[],
   ): Promise<void> {
-    await locator.setInputFiles(files);
+    return this.executeAction("SetInputFiles", locator, () =>
+      locator.setInputFiles(files),
+    );
   }
 
   async chooseFiles(
     trigger: () => Promise<void>,
     files: Parameters<FileChooser["setFiles"]>[0],
   ): Promise<void> {
-    const [fileChooser] = await Promise.all([
-      this.page.waitForEvent("filechooser"),
-      trigger(),
-    ]);
-    await fileChooser.setFiles(files);
+    try {
+      const [fileChooser] = await Promise.all([
+        this.page.waitForEvent("filechooser"),
+        trigger(),
+      ]);
+
+      await fileChooser.setFiles(files);
+    } catch (error) {
+      logger.error(
+        `ChooseFiles failed. Error: ${
+          error instanceof Error ? error.message : String(error)
+        }`,
+      );
+
+      throw error;
+    }
   }
 
   async waitForDownload(trigger: () => Promise<void>): Promise<Download> {
-    const [download] = await Promise.all([
-      this.page.waitForEvent("download"),
-      trigger(),
-    ]);
-    return download;
+    try {
+      const [download] = await Promise.all([
+        this.page.waitForEvent("download"),
+        trigger(),
+      ]);
+
+      return download;
+    } catch (error) {
+      logger.error(
+        `WaitForDownload failed. Error: ${
+          error instanceof Error ? error.message : String(error)
+        }`,
+      );
+
+      throw error;
+    }
   }
 
-  async scrollIntoViewIfNeed(locator: Locator): Promise<void> {
-    await locator.scrollIntoViewIfNeeded();
+  async scrollIntoViewIfNeeded(locator: Locator): Promise<void> {
+    return this.executeAction("ScrollIntoView", locator, () =>
+      locator.scrollIntoViewIfNeeded(),
+    );
   }
 
   async dblclick(locator: Locator): Promise<void> {
-    await locator.dblclick();
+    return this.executeAction("DoubleClick", locator, () => locator.dblclick());
   }
 
   async focus(locator: Locator): Promise<void> {
-    await locator.focus();
+    return this.executeAction("Focus", locator, () => locator.focus());
   }
 
-  async dragTo(fromlocator: Locator, toLocator: Locator) {
-    await fromlocator.dragTo(toLocator);
+  async dragTo(fromLocator: Locator, toLocator: Locator): Promise<void> {
+    try {
+      await fromLocator.dragTo(toLocator);
+    } catch (error) {
+      logger.error(
+        `DragTo failed: ${fromLocator.toString()} -> ${toLocator.toString()}. Error: ${
+          error instanceof Error ? error.message : String(error)
+        }`,
+      );
+
+      throw error;
+    }
   }
 
-  async boundingBox(locator: Locator): ReturnType<Locator["boundingBox"]> {
-    return locator.boundingBox();
+  boundingBox(locator: Locator): ReturnType<Locator["boundingBox"]> {
+    return this.executeAction("BoundingBox", locator, () =>
+      locator.boundingBox(),
+    );
   }
 
   // 常用断言
