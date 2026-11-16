@@ -2,21 +2,36 @@ import { BasePage } from "../base/basePage";
 import { type Page } from "@playwright/test";
 import { TextFields } from "../pages/testFields";
 import { NavigatePage } from "../pages/navigatePage";
+import { DropdownMenu } from "../pages/dropdownMenuPage";
 
 export class PageManager {
-  readonly textFields: TextFields;
-  readonly navigatePage: NavigatePage;
+  private _textFields?: TextFields;
+  private _navigatePage?: NavigatePage;
+  private _dropdownMenu?: DropdownMenu;
 
-  constructor(page: Page) {
-    this.textFields = new TextFields(page);
-    this.navigatePage = new NavigatePage(page);
+  constructor(private page: Page) {}
+
+  get textFields(): TextFields {
+    if (!this._textFields) {
+      this._textFields = new TextFields(this.page);
+    }
+
+    return this._textFields;
   }
 
-  testTextField() {
-    return this.textFields;
+  get navigatePage(): NavigatePage {
+    if (!this._navigatePage) {
+      this._navigatePage = new NavigatePage(this.page);
+    }
+
+    return this._navigatePage;
   }
 
-  testNavigatePage() {
-    return this.navigatePage;
+  get dropdownMenu(): DropdownMenu {
+    if (!this._dropdownMenu) {
+      this._dropdownMenu = new DropdownMenu(this.page);
+    }
+
+    return this._dropdownMenu;
   }
 }

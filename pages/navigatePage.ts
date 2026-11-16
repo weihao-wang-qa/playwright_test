@@ -7,7 +7,16 @@ export class NavigatePage extends BasePage {
   }
 
   async gotoTextFields() {
-    const locator = this.page.getByText("Text Fields");
-    await this.click(locator);
+    const textFields = this.page.getByText("Text Fields");
+    await this.asserttoBeVisible(textFields);
+    await textFields.scrollIntoViewIfNeeded();
+    await this.click(textFields);
+  }
+
+  async gotoDropdownMenu() {
+    const dropdownMenu = this.page.getByText("Dropdown Menus");
+    await this.asserttoBeVisible(dropdownMenu);
+    await dropdownMenu.scrollIntoViewIfNeeded();
+    await this.click(dropdownMenu);
   }
 }
