@@ -4,12 +4,14 @@ import { TextFields } from "./testFieldsPage";
 import { NavigatePage } from "../pages/navigatePage";
 import { DropdownMenu } from "../pages/dropdownMenuPage";
 import { Sliders } from "../pages/slidersPage";
+import { DatePickers } from "../pages/datePickers";
 
 export class PageManager {
   private _textFields?: TextFields;
   private _navigatePage?: NavigatePage;
   private _dropdownMenu?: DropdownMenu;
   private _sliders?: Sliders;
+  private _datePickers?: DatePickers;
 
   constructor(private page: Page) {}
 
@@ -43,5 +45,13 @@ export class PageManager {
     }
 
     return this._sliders;
+  }
+
+  get datePickers(): DatePickers {
+    if (!this._datePickers) {
+      this._datePickers = new DatePickers(this.page);
+    }
+
+    return this._datePickers;
   }
 }

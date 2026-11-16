@@ -35,8 +35,8 @@ export class Sliders extends BasePage {
     await this.mouseUp();
   }
 
-  async testSingleValueSliders(n: number, value: string) {
-    await this.moveSlider(this.singleValueSliders, 175, n);
+  async testSingleValueSliders(offectX: number, value: string) {
+    await this.moveSlider(this.singleValueSliders, 175, offectX);
     await this.asserttoBeVisible(this.singleCurrentValue);
     const currentValue = await this.getInnerText(this.singleCurrentValue);
     const expectedValue = `Current value: ${value}`;

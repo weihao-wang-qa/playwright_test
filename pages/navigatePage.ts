@@ -26,4 +26,11 @@ export class NavigatePage extends BasePage {
     await sliders.scrollIntoViewIfNeeded();
     await this.click(sliders);
   }
+
+  async gotoDatePicker() {
+    const datePickers = this.page.getByText("Date Pickers");
+    await this.asserttoBeVisible(datePickers);
+    await datePickers.scrollIntoViewIfNeeded();
+    await this.click(datePickers);
+  }
 }
