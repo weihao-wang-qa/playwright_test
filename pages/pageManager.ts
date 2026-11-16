@@ -1,13 +1,15 @@
 import { BasePage } from "../base/basePage";
 import { type Page } from "@playwright/test";
-import { TextFields } from "../pages/testFields";
+import { TextFields } from "./testFieldsPage";
 import { NavigatePage } from "../pages/navigatePage";
 import { DropdownMenu } from "../pages/dropdownMenuPage";
+import { Sliders } from "../pages/slidersPage";
 
 export class PageManager {
   private _textFields?: TextFields;
   private _navigatePage?: NavigatePage;
   private _dropdownMenu?: DropdownMenu;
+  private _sliders?: Sliders;
 
   constructor(private page: Page) {}
 
@@ -33,5 +35,13 @@ export class PageManager {
     }
 
     return this._dropdownMenu;
+  }
+
+  get sliders(): Sliders {
+    if (!this._sliders) {
+      this._sliders = new Sliders(this.page);
+    }
+
+    return this._sliders;
   }
 }

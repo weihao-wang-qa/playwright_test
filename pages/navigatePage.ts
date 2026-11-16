@@ -19,4 +19,11 @@ export class NavigatePage extends BasePage {
     await dropdownMenu.scrollIntoViewIfNeeded();
     await this.click(dropdownMenu);
   }
+
+  async gotoSliders() {
+    const sliders = this.page.getByText("Sliders");
+    await this.asserttoBeVisible(sliders);
+    await sliders.scrollIntoViewIfNeeded();
+    await this.click(sliders);
+  }
 }

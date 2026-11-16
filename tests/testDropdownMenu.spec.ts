@@ -2,7 +2,6 @@ import { test } from "../fixtures/uiFixtures";
 import { PageManager } from "../pages/pageManager";
 import type { DropdownMenuData } from "../data/dataType";
 import dropdownData from "../data/dropDownMenu.json";
-import logger from "../utils/logger";
 
 const fruitOptions = dropdownData satisfies DropdownMenuData[];
 

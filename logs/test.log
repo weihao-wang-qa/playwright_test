@@ -232,3 +232,59 @@ Call log:
 2026-11-16 17:09:56 INFO inputEmail is : abc@gmail.com
 2026-11-16 17:09:56 INFO inputEmailAfterClear is : 
 2026-11-16 17:09:57 INFO validMessage is : Email valid: Yes
+2026-11-16 17:10:46 INFO ========== Login Success ==========
+2026-11-16 17:10:46 INFO ========== Login Fixture Completed ==========
+2026-11-16 17:10:46 INFO Select fruit: Apple
+2026-11-16 17:10:47 INFO Selected fruit: Apple
+2026-11-16 18:08:23 INFO ========== Login Success ==========
+2026-11-16 18:08:23 INFO ========== Login Fixture Completed ==========
+2026-11-16 18:10:19 INFO ========== Login Success ==========
+2026-11-16 18:10:19 INFO ========== Login Fixture Completed ==========
+2026-11-16 18:10:29 ERROR BoundingBox failed -> locator('#single-slider'). Error: locator.boundingBox: Test ended.
+Call log:
+[2m  - waiting for locator('#single-slider')[22m
+
+2026-11-16 18:10:54 INFO ========== Login Success ==========
+2026-11-16 18:10:54 INFO ========== Login Fixture Completed ==========
+2026-11-16 18:11:08 ERROR BoundingBox failed -> locator('#single-slider'). Error: locator.boundingBox: Test ended.
+Call log:
+[2m  - waiting for locator('#single-slider')[22m
+
+2026-11-16 18:11:14 INFO ========== Login Success ==========
+2026-11-16 18:11:14 INFO ========== Login Fixture Completed ==========
+2026-11-16 18:11:22 ERROR BoundingBox failed -> locator('#single-slider'). Error: locator.boundingBox: Test ended.
+Call log:
+[2m  - waiting for locator('#single-slider')[22m
+
+2026-11-16 18:11:28 INFO ========== Login Success ==========
+2026-11-16 18:11:28 INFO ========== Login Fixture Completed ==========
+2026-11-16 18:11:43 ERROR BoundingBox failed -> locator('#single-slider'). Error: locator.boundingBox: Test timeout of 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('#single-slider')[22m
+
+2026-11-16 18:12:33 INFO ========== Login Success ==========
+2026-11-16 18:12:33 INFO ========== Login Fixture Completed ==========
+2026-11-16 18:12:47 ERROR BoundingBox failed -> locator('#single-slider'). Error: locator.boundingBox: Test timeout of 15000ms exceeded.
+Call log:
+[2m  - waiting for locator('#single-slider')[22m
+
+2026-11-16 18:14:24 INFO ========== Login Success ==========
+2026-11-16 18:14:24 INFO ========== Login Fixture Completed ==========
+2026-11-16 18:15:04 INFO ========== Login Success ==========
+2026-11-16 18:15:04 INFO ========== Login Fixture Completed ==========
+2026-11-16 18:16:10 INFO ========== Login Success ==========
+2026-11-16 18:16:10 INFO ========== Login Fixture Completed ==========
+2026-11-16 18:16:24 ERROR GetInnerText failed -> getByText('Single Value Slider').locator('.mt-2'). Error: locator.innerText: Test timeout of 15000ms exceeded.
+Call log:
+[2m  - waiting for getByText('Single Value Slider').locator('.mt-2')[22m
+
+2026-11-16 18:20:06 INFO ========== Login Success ==========
+2026-11-16 18:20:06 INFO ========== Login Fixture Completed ==========
+2026-11-16 18:53:22 INFO ========== Login Success ==========
+2026-11-16 18:53:22 INFO ========== Login Fixture Completed ==========
+2026-11-16 19:13:19 INFO ========== Login Success ==========
+2026-11-16 19:13:19 INFO ========== Login Fixture Completed ==========
+2026-11-16 19:14:15 INFO ========== Login Success ==========
+2026-11-16 19:14:15 INFO ========== Login Fixture Completed ==========
+2026-11-16 19:20:57 INFO ========== Login Success ==========
+2026-11-16 19:20:57 INFO ========== Login Fixture Completed ==========

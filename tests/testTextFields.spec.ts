@@ -2,7 +2,6 @@ import { test } from "../fixtures/uiFixtures";
 import { PageManager } from "../pages/pageManager";
 import type { EmailTestData } from "../data/dataType";
 import emailTestData from "../data/textFields.json";
-import logger from "../utils/logger";
 
 const emailData: EmailTestData[] = emailTestData;
 
