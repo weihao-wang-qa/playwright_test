@@ -29,9 +29,9 @@ export class DatePickers extends BasePage {
     has: this.page.getByRole("heading", { name: "Date Range Picker" }),
   });
 
-  private singleDateSelect = this.singleDatePicker.getByRole("button", {
-    name: "Pick a date",
-  });
+  private rangeDateSelect = this.rangeDatePicker.getByLabel(
+    "Select a date range",
+  );
 
   constructor(page: Page) {
     super(page);
