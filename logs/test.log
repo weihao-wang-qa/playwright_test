@@ -100,3 +100,69 @@ Call log:
 2026-11-17 15:35:43 INFO ========== Login Success ==========
 2026-11-17 15:35:43 INFO ========== Login Fixture Completed ==========
 2026-11-17 15:35:44 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 16:17:19 INFO ========== Login Success ==========
+2026-11-17 16:17:19 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:47:22 INFO ========== Login Success ==========
+2026-11-17 16:47:22 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:48:41 INFO ========== Login Success ==========
+2026-11-17 16:48:41 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:49:33 INFO ========== Login Success ==========
+2026-11-17 16:49:33 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:49:46 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
+Call log:
+[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
+
+2026-11-17 16:49:52 INFO ========== Login Success ==========
+2026-11-17 16:49:52 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:50:49 INFO ========== Login Success ==========
+2026-11-17 16:50:49 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:51:02 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
+Call log:
+[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
+
+2026-11-17 16:51:09 INFO ========== Login Success ==========
+2026-11-17 16:51:09 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:52:23 INFO ========== Login Success ==========
+2026-11-17 16:52:23 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:52:48 INFO ========== Login Success ==========
+2026-11-17 16:52:48 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:54:25 INFO ========== Login Success ==========
+2026-11-17 16:54:25 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:54:34 ERROR GetInnerText failed -> getByTestId('selected-rows'). Error: locator.innerText: Test ended.
+Call log:
+[2m  - waiting for getByTestId('selected-rows')[22m
+
+2026-11-17 16:54:42 INFO ========== Login Success ==========
+2026-11-17 16:54:42 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:54:47 ERROR GetInnerText failed -> getByTestId('selected-rows'). Error: locator.innerText: Test ended.
+Call log:
+[2m  - waiting for getByTestId('selected-rows')[22m
+
+2026-11-17 16:54:59 INFO ========== Login Success ==========
+2026-11-17 16:54:59 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:55:14 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
+Call log:
+[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
+
+2026-11-17 16:55:23 INFO ========== Login Success ==========
+2026-11-17 16:55:24 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:55:43 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
+Call log:
+[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
+
+2026-11-17 16:55:57 INFO ========== Login Success ==========
+2026-11-17 16:55:57 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:56:35 INFO ========== Login Success ==========
+2026-11-17 16:56:35 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:57:56 INFO ========== Login Success ==========
+2026-11-17 16:57:56 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:58:26 INFO ========== Login Success ==========
+2026-11-17 16:58:26 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:59:11 INFO ========== Login Success ==========
+2026-11-17 16:59:11 INFO ========== Login Fixture Completed ==========
+2026-11-17 16:59:23 ERROR GetInnerText failed -> getByTestId('selected-rows'). Error: locator.innerText: Test ended.
+Call log:
+[2m  - waiting for getByTestId('selected-rows')[22m
+
+2026-11-17 16:59:30 INFO ========== Login Success ==========
+2026-11-17 16:59:30 INFO ========== Login Fixture Completed ==========

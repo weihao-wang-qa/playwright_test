@@ -33,4 +33,11 @@ export class NavigatePage extends BasePage {
     await datePickers.scrollIntoViewIfNeeded();
     await this.click(datePickers);
   }
+
+  async gotoTables() {
+    const Tables = this.page.getByText("Tables");
+    await this.asserttoBeVisible(Tables);
+    await Tables.scrollIntoViewIfNeeded();
+    await this.click(Tables);
+  }
 }

@@ -5,6 +5,7 @@ import { NavigatePage } from "../pages/navigatePage";
 import { DropdownMenu } from "../pages/dropdownMenuPage";
 import { Sliders } from "../pages/slidersPage";
 import { DatePickers } from "../pages/datePickers";
+import { TablePage } from "../pages/tablesPage";
 
 export class PageManager {
   private _textFields?: TextFields;
@@ -12,6 +13,7 @@ export class PageManager {
   private _dropdownMenu?: DropdownMenu;
   private _sliders?: Sliders;
   private _datePickers?: DatePickers;
+  private _tablePage?: TablePage;
 
   constructor(private page: Page) {}
 
@@ -53,5 +55,13 @@ export class PageManager {
     }
 
     return this._datePickers;
+  }
+
+  get tablePage(): TablePage {
+    if (!this._tablePage) {
+      this._tablePage = new TablePage(this.page);
+    }
+
+    return this._tablePage;
   }
 }
