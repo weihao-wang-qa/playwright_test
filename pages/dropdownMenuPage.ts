@@ -4,11 +4,9 @@ import logger from "../utils/logger";
 
 export class DropdownMenu extends BasePage {
   // Locators
-  private fruitSelect = this.page.getByRole("combobox", {
-    name: "Select a fruit",
-  });
+  private fruitSelect = this.getByRole("combobox", "Select a fruit");
 
-  private selectedFruit = this.page.locator("#fruit-select");
+  private selectedFruit = this.getByLocator("#fruit-select");
 
   constructor(page: Page) {
     super(page);
@@ -22,9 +20,7 @@ export class DropdownMenu extends BasePage {
     await this.click(this.fruitSelect);
 
     // Select option
-    const selectOption = this.page.getByRole("option", {
-      name: fruit,
-    });
+    const selectOption = this.getByRole("option", fruit);
 
     await this.asserttoBeVisible(selectOption);
     await this.click(selectOption);

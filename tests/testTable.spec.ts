@@ -1,16 +1,22 @@
 import { test } from "../fixtures/uiFixtures";
 import { PageManager } from "../pages/pageManager";
-import type { DropdownMenuData } from "../data/dataType";
-import dropdownData from "../data/dropDownMenu.json";
+import type { TableSearch } from "../data/dataType";
+import tableSearch from "../data/tableSearch.json";
 
-test(`Test Tables Search`, async ({ loggedInPage }) => {
-  const pm = new PageManager(loggedInPage);
-  await test.step("Navigate to TextFields", async () => {
-    await pm.navigatePage.gotoTables();
-  });
+const tableSearchs = tableSearch satisfies TableSearch[];
 
-  await test.step(`Verify email fill`, async () => {
-    await pm.tablePage.tableSearch("INV002", 1);
+test.describe("Table Tests", () => {
+  tableSearchs.forEach(({ invoice, expectedCount }) => {
+    test(`Test Tables Search ${invoice}`, async ({ loggedInPage }) => {
+      const pm = new PageManager(loggedInPage);
+      await test.step("Navigate to TextFields", async () => {
+        await pm.navigatePage.gotoTables();
+      });
+
+      await test.step(`Verify email fill`, async () => {
+        await pm.tablePage.tableSearch(invoice, expectedCount);
+      });
+    });
   });
 });
 

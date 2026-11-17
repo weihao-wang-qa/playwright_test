@@ -5,39 +5,39 @@ import { CommonUtils } from "../utils/common";
 
 export class DatePickers extends BasePage {
   // Locators
-  private singleDatePicker = this.page.locator(".space-y-2").filter({
-    has: this.page.getByRole("heading", { name: "Single Date Picker" }),
-  });
+  private singleDatePicker1 = this.getByLocator(".space-y-2");
+  private singleDatePick = this.getByRole("heading", "Single Date Picker");
+  private singleDatePicker = this.filterByLocator(
+    this.singleDatePicker1,
+    this.singleDatePick,
+  );
 
   private singleDateSelect = this.singleDatePicker.getByRole("button", {
     name: "Pick a date",
   });
 
-  private captionShow = this.page.locator(".rdp-month_caption");
+  private captionShow = this.getByLocator(".rdp-month_caption");
 
-  private moveOnButton = this.page.getByRole("button", {
-    name: "Go to the Next Month",
-  });
+  private moveOnButton = this.getByRole("button", "Go to the Next Month");
 
-  private backButton = this.page.getByRole("button", {
-    name: "Go to the Previous Month",
-  });
+  private backButton = this.getByRole("button", "Go to the Previous Month");
 
-  private dateDisplay = this.page.getByTestId("selected-date-display");
+  private dateDisplay = this.getByTestId("selected-date-display");
 
-  private rangeDatePicker = this.page.locator(".space-y-2").filter({
-    has: this.page.getByRole("heading", { name: "Date Range Picker" }),
-  });
+  private rangeDatePicker1 = this.getByLocator(".space-y-2");
+
+  private rangeDatePicker = this.filterByLocator(
+    this.rangeDatePicker1,
+    this.getByRole("heading", "Date Range Picker"),
+  );
 
   private rangeDateSelect = this.rangeDatePicker.getByLabel(
     "Select a date range",
   );
 
-  private rangeDateDisplay = this.page.getByTestId(
-    "selected-date-range-display",
-  );
+  private rangeDateDisplay = this.getByTestId("selected-date-range-display");
 
-  private dateTable = this.page.locator(".rdp-month_grid");
+  private dateTable = this.getByLocator(".rdp-month_grid");
 
   constructor(page: Page) {
     super(page);
@@ -61,7 +61,7 @@ export class DatePickers extends BasePage {
       commonutils,
     );
     const iosDate = commonutils.toISODate(dateNeedToSelect);
-    const dateLocator = this.page.locator(`[data-day=\"${iosDate}\"]`);
+    const dateLocator = this.getByLocator(`[data-day=\"${iosDate}\"]`);
     await this.asserttoBeVisible(dateLocator);
     await this.click(dateLocator);
     await this.mouseClick(500, 700);

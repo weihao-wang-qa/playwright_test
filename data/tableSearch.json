@@ -1,0 +1,14 @@
+[
+  {
+    "invoice": "INV001",
+    "expectedCount": 1
+  },
+  {
+    "invoice": "INV007",
+    "expectedCount": 1
+  },
+  {
+    "invoice": "INV012",
+    "expectedCount": 0
+  }
+]

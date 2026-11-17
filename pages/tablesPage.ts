@@ -4,16 +4,17 @@ import logger from "../utils/logger";
 // email： "testuser@upex.dev" ， password： "Test123!"
 
 export class TablePage extends BasePage {
+  private searchButton = this.getByPlaceHolder("Search invoices...");
+  private tableBody = this.getByLocator("table tbody");
+  private selectRows = this.getByTestId("selected-rows");
   constructor(page: Page) {
     super(page);
   }
 
   async tableSearch(invoice: string, expectedCount: number) {
-    const searchButton = this.page.getByPlaceholder("Search invoices...");
-    await this.fill(searchButton, invoice);
+    await this.fill(this.searchButton, invoice);
     await this.waitForTimeout(200);
-    const tableBody = this.page.locator("table tbody");
-    const rows = tableBody.locator("tr");
+    const rows = this.tableBody.locator("tr");
     const count = await rows.count();
     this.assertEqual(count, expectedCount);
     for (let i = 0; i < count; i++) {
@@ -27,15 +28,13 @@ export class TablePage extends BasePage {
   async tableSelect(invoiceList: string[]) {
     let expectedValue = `Selected Rows:`;
     for (const invoice of invoiceList) {
-      const tableBody = this.page.locator("table tbody");
-      const rows = tableBody.locator("tr");
+      const rows = this.tableBody.locator("tr");
       const targetRow = this.filterByText(rows, invoice);
       await this.scrollIntoViewIfNeeded(targetRow);
       const checkbox = targetRow.getByRole("checkbox");
       this.click(checkbox);
       await this.waitForTimeout(300);
-      const selectRows = this.page.getByTestId("selected-rows");
-      const selectRowsValue = await this.getInnerText(selectRows);
+      const selectRowsValue = await this.getInnerText(this.selectRows);
       console.log(selectRowsValue);
       const index = invoiceList.indexOf(invoice);
       if (index === 0) {

@@ -31,6 +31,32 @@ export class BasePage {
     }
   }
 
+  private async executeAssertion(
+    assertionName: string,
+    assertion: () => void | Promise<void>,
+    target: string,
+  ): Promise<void> {
+    try {
+      await assertion();
+    } catch (error) {
+      logger.error(
+        `${assertionName} failed -> ${target}. Error: ${
+          error instanceof Error ? error.message : String(error)
+        }`,
+      );
+
+      throw error;
+    }
+  }
+
+  private formatAssertionValue(value: unknown): string {
+    try {
+      return JSON.stringify(value) ?? String(value);
+    } catch {
+      return String(value);
+    }
+  }
+
   getByRole(role: AriaRole, name?: string | RegExp, exact?: boolean): Locator {
     return this.page.getByRole(role, { name, exact });
   }
@@ -276,7 +302,11 @@ export class BasePage {
       return;
     }
 
-    expect(actual as any).toEqual(expected);
+    await this.executeAssertion(
+      "AssertEqual",
+      () => expect(actual as any).toEqual(expected),
+      `actual: ${this.formatAssertionValue(actual)}, expected: ${this.formatAssertionValue(expected)}`,
+    );
   }
 
   async assertChecked(
@@ -289,7 +319,11 @@ export class BasePage {
       return;
     }
 
-    await expect(locator).toBeChecked({ checked });
+    await this.executeAssertion(
+      "AssertChecked",
+      () => expect(locator).toBeChecked({ checked }),
+      locator.toString(),
+    );
   }
 
   async asserttoBeVisible(
@@ -300,8 +334,26 @@ export class BasePage {
       await expect.soft(locator).toBeVisible();
       return;
     }
+    await this.executeAssertion(
+      "AssertVisible",
+      () => expect(locator).toBeVisible(),
+      locator.toString(),
+    );
+  }
 
-    await expect(locator).toBeVisible();
+  async asserttoBeHidden(
+    locator: Locator,
+    option: boolean = false,
+  ): Promise<void> {
+    if (option) {
+      await expect.soft(locator).toBeHidden();
+      return;
+    }
+    await this.executeAssertion(
+      "AssertHidden",
+      () => expect(locator).toBeHidden(),
+      locator.toString(),
+    );
   }
 
   async assertHaveText(
@@ -314,7 +366,11 @@ export class BasePage {
       return;
     }
 
-    await expect(locator).toHaveText(text);
+    await this.executeAssertion(
+      "AssertHaveText",
+      () => expect(locator).toHaveText(text),
+      locator.toString(),
+    );
   }
 
   // 鼠标操作

@@ -4,16 +4,14 @@ import logger from "../utils/logger";
 
 export class Sliders extends BasePage {
   // Locators
-  private singleValueSliders = this.page.locator("#single-slider");
-  private singleCurrentValue = this.page
-    .getByTestId("single-slider-section")
+  private singleValueSliders = this.getByLocator("#single-slider");
+  private singleCurrentValue = this.getByTestId("single-slider-section")
     .locator(".mt-2");
 
-  private rangeValueSliders = this.page.locator("#range-slider");
-  private maximumSlider = this.page.getByRole("slider", { name: "Maximum" });
-  private minimumSlider = this.page.getByRole("slider", { name: "Minimum" });
-  private rangeCurrentValue = this.page
-    .getByTestId("range-slider-section")
+  private rangeValueSliders = this.getByLocator("#range-slider");
+  private maximumSlider = this.getByRole("slider", "Maximum");
+  private minimumSlider = this.getByRole("slider", "Minimum");
+  private rangeCurrentValue = this.getByTestId("range-slider-section")
     .locator(".mt-2");
 
   constructor(page: Page) {

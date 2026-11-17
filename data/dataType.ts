@@ -20,3 +20,8 @@ export interface RangeDatePicker {
   startDate: Date;
   endDate: Date;
 }
+
+export interface TableSearch {
+  invoice: string;
+  expectedCount: number;
+}

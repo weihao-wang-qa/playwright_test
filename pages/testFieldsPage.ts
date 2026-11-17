@@ -3,11 +3,11 @@ import { type Page } from "@playwright/test";
 import logger from "../utils/logger";
 
 export class TextFields extends BasePage {
-  private basicInput = this.page.getByLabel("Basic Input");
+  private basicInput = this.getByLabel("Basic Input");
 
-  private paste = this.page.getByRole("button", { name: "Paste" });
+  private paste = this.getByRole("button", "Paste");
 
-  private validEmail = this.page.getByTestId("email-validation");
+  private validEmail = this.getByTestId("email-validation");
 
   constructor(page: Page) {
     super(page);
@@ -22,7 +22,7 @@ export class TextFields extends BasePage {
     await this.assertEqual(inputEmail, email);
 
     //清除文本
-    const clearButton = this.page.getByRole("button", { name: "Clear" });
+    const clearButton = this.getByRole("button", "Clear");
     await this.click(clearButton);
     await this.page.waitForTimeout(100);
     const inputEmailAfterClear = await this.getInputValue(this.basicInput);
@@ -37,9 +37,9 @@ export class TextFields extends BasePage {
     //await this.assertEqual(inputEmailAfterPaste, email);
 
     // 输入邮箱
-    const emailInput = this.page.getByPlaceholder("Enter your email");
+    const emailInput = this.getByPlaceHolder("Enter your email");
     await this.fill(emailInput, email);
-    await this.page.waitForTimeout(100);
+    await this.waitForTimeout(100);
 
     const validMessage = await this.getInnerText(this.validEmail);
     logger.info(`validMessage is : ${validMessage}`);

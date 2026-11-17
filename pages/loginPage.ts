@@ -9,12 +9,12 @@ export class LoginPage extends BasePage {
   }
 
   async login(email: string, password: string) {
-    await this.page.goto("/login");
-    await this.page.getByPlaceholder("you@example.com").fill(email);
-    await this.page.getByPlaceholder("Enter your password").fill(password);
-    await this.page.getByRole("button", { name: "Sign in" }).click();
-    await this.page.getByTestId("app-logo-upex").click();
-    await this.asserttoBeVisible(this.page.getByText("Welcome to UPEX DOJO"));
+    await this.navigateTo("/login");
+    await this.fill(this.getByPlaceHolder("you@example.com"), email);
+    await this.fill(this.getByPlaceHolder("Enter your password"), password);
+    await this.click(this.getByRole("button", "Sign in"));
+    await this.click(this.getByTestId("app-logo-upex"));
+    await this.asserttoBeVisible(this.getByText("Welcome to UPEX DOJO"));
     logger.info("========== Login Success ==========");
   }
 }

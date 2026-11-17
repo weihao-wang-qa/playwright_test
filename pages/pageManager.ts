@@ -6,6 +6,7 @@ import { DropdownMenu } from "../pages/dropdownMenuPage";
 import { Sliders } from "../pages/slidersPage";
 import { DatePickers } from "../pages/datePickers";
 import { TablePage } from "../pages/tablesPage";
+import { Tooltips } from "../pages/tooltipsPage";
 
 export class PageManager {
   private _textFields?: TextFields;
@@ -14,6 +15,7 @@ export class PageManager {
   private _sliders?: Sliders;
   private _datePickers?: DatePickers;
   private _tablePage?: TablePage;
+  private _tooltips?: Tooltips;
 
   constructor(private page: Page) {}
 
@@ -63,5 +65,13 @@ export class PageManager {
     }
 
     return this._tablePage;
+  }
+
+  get tooltips(): Tooltips {
+    if (!this._tooltips) {
+      this._tooltips = new Tooltips(this.page);
+    }
+
+    return this._tooltips;
   }
 }
