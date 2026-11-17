@@ -257,6 +257,12 @@ export class BasePage {
     }
   }
 
+  async downloadFiles(trigger: () => Promise<void>, savePath: string) {
+    const download = await this.waitForDownload(trigger);
+    await download.saveAs(savePath);
+    return download.suggestedFilename();
+  }
+
   async scrollIntoViewIfNeeded(locator: Locator): Promise<void> {
     return this.executeAction("ScrollIntoView", locator, () =>
       locator.scrollIntoViewIfNeeded(),

@@ -54,4 +54,11 @@ export class NavigatePage extends BasePage {
     await fileUploads.scrollIntoViewIfNeeded();
     await this.click(fileUploads);
   }
+
+  async gotoFileDownload() {
+    const fileDownloads = this.getByText("File Downloads");
+    await this.asserttoBeVisible(fileDownloads);
+    await fileDownloads.scrollIntoViewIfNeeded();
+    await this.click(fileDownloads);
+  }
 }

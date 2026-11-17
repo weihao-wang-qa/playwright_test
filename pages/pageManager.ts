@@ -7,6 +7,8 @@ import { Sliders } from "../pages/slidersPage";
 import { DatePickers } from "../pages/datePickers";
 import { TablePage } from "../pages/tablesPage";
 import { Tooltips } from "../pages/tooltipsPage";
+import { FIleUpload } from "../pages/fileUpload";
+import { FileDownload } from "../pages/downloadFilePage";
 
 export class PageManager {
   private _textFields?: TextFields;
@@ -16,8 +18,26 @@ export class PageManager {
   private _datePickers?: DatePickers;
   private _tablePage?: TablePage;
   private _tooltips?: Tooltips;
+  private _fIleUpload?: FIleUpload;
+  private _fileDownload?: FileDownload;
 
   constructor(private page: Page) {}
+
+  get fileDownload(): FileDownload {
+    if (!this._fileDownload) {
+      this._fileDownload = new FileDownload(this.page);
+    }
+
+    return this._fileDownload;
+  }
+
+  get fIleUpload(): FIleUpload {
+    if (!this._fIleUpload) {
+      this._fIleUpload = new FIleUpload(this.page);
+    }
+
+    return this._fIleUpload;
+  }
 
   get textFields(): TextFields {
     if (!this._textFields) {

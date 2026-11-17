@@ -5,14 +5,16 @@ import logger from "../utils/logger";
 export class Sliders extends BasePage {
   // Locators
   private singleValueSliders = this.getByLocator("#single-slider");
-  private singleCurrentValue = this.getByTestId("single-slider-section")
-    .locator(".mt-2");
+  private singleCurrentValue = this.getByTestId(
+    "single-slider-section",
+  ).locator(".mt-2");
 
   private rangeValueSliders = this.getByLocator("#range-slider");
   private maximumSlider = this.getByRole("slider", "Maximum");
   private minimumSlider = this.getByRole("slider", "Minimum");
-  private rangeCurrentValue = this.getByTestId("range-slider-section")
-    .locator(".mt-2");
+  private rangeCurrentValue = this.getByTestId("range-slider-section").locator(
+    ".mt-2",
+  );
 
   constructor(page: Page) {
     super(page);
@@ -54,6 +56,6 @@ export class Sliders extends BasePage {
     await this.asserttoBeVisible(this.rangeCurrentValue);
     const currentValue = await this.getInnerText(this.rangeCurrentValue);
     const expectedValue = `Current value: ${valueMin}-${valueMax}`;
-    this.assertEqual(currentValue, expectedValue);
+    await this.assertEqual(currentValue, expectedValue);
   }
 }

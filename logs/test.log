@@ -724,3 +724,51 @@ Call log:
 2026-11-17 22:05:58 INFO -----hover me button-----
 2026-11-17 22:06:00 INFO -----click 0 0-----
 2026-11-17 22:06:01 INFO -----hover and me button-----
+2026-11-17 22:34:20 INFO ========== Login Success ==========
+2026-11-17 22:34:20 INFO ========== Login Fixture Completed ==========
+2026-11-17 22:34:21 ERROR SetInputFiles failed -> getByLabel('Choose a file'). Error: ENOENT: no such file or directory, stat 'C:\Tools\project\playwright-js-demo\playwright-js-demo	est-fileabc.txt'
+2026-11-17 22:35:24 INFO ========== Login Success ==========
+2026-11-17 22:35:24 INFO ========== Login Fixture Completed ==========
+2026-11-17 22:35:25 ERROR SetInputFiles failed -> getByLabel('Choose a file'). Error: ENOENT: no such file or directory, stat 'C:\Tools\project\playwright-js-demo\playwright-js-demo\test-file\abc.txt'
+2026-11-17 22:38:47 INFO ========== Login Success ==========
+2026-11-17 22:38:47 INFO ========== Login Fixture Completed ==========
+2026-11-17 23:24:35 INFO ========== Login Success ==========
+2026-11-17 23:24:35 INFO ========== Login Fixture Completed ==========
+2026-11-17 23:27:47 INFO ========== Login Success ==========
+2026-11-17 23:27:47 INFO ========== Login Fixture Completed ==========
+2026-11-17 23:28:15 INFO ========== Login Success ==========
+2026-11-17 23:28:15 INFO ========== Login Fixture Completed ==========
+2026-11-17 23:30:38 INFO ========== Login Success ==========
+2026-11-17 23:30:38 INFO ========== Login Fixture Completed ==========
+2026-11-17 23:30:40 ERROR AssertEqual failed -> actual: "cursos-blackhole.png", expected: "Start Practicing". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+Expected: [32m"[7mStart Practici[27mng"[39m
+Received: [31m"[7mcursos-blackhole.p[27mng"[39m
+2026-11-17 23:32:40 INFO ========== Login Success ==========
+2026-11-17 23:32:40 INFO ========== Login Fixture Completed ==========
+2026-11-17 23:32:48 ERROR WaitForDownload failed. Error: page.waitForEvent: Test ended.
+=========================== logs ===========================
+waiting for event "download"
+============================================================
+2026-11-17 23:32:48 ERROR Click failed -> getByRole('button', { name: 'Download' }). Error: locator.click: Test ended.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Download' })[22m
+
+2026-11-17 23:32:54 INFO ========== Login Success ==========
+2026-11-17 23:32:54 INFO ========== Login Fixture Completed ==========
+2026-11-17 23:32:56 ERROR AssertEqual failed -> actual: "cursos-blackhole.png", expected: "Start Practicing". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+Expected: [32m"[7mStart Practici[27mng"[39m
+Received: [31m"[7mcursos-blackhole.p[27mng"[39m
+2026-11-17 23:36:34 INFO ========== Login Success ==========
+2026-11-17 23:36:34 INFO ========== Login Fixture Completed ==========
+2026-11-17 23:38:15 INFO ========== Login Success ==========
+2026-11-17 23:38:15 INFO ========== Login Fixture Completed ==========
+2026-11-17 23:38:44 ERROR GetInnerText failed -> getByTestId('file-name'). Error: locator.innerText: Test timeout of 30000ms exceeded.
+Call log:
+[2m  - waiting for getByTestId('file-name')[22m
+
+2026-11-17 23:40:12 INFO ========== Login Success ==========
+2026-11-17 23:40:12 INFO ========== Login Fixture Completed ==========
+2026-11-17 23:40:27 INFO ========== Login Success ==========
+2026-11-17 23:40:27 INFO ========== Login Fixture Completed ==========
