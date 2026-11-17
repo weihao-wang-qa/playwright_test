@@ -11,3 +11,12 @@ export interface SingleValueSliders {
   offectX: number;
   value: string;
 }
+
+export interface SingleDatePicker {
+  dateNeedToSelect: string;
+}
+
+export interface RangeDatePicker {
+  startDate: Date;
+  endDate: Date;
+}

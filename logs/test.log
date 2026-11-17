@@ -1,398 +1,102 @@
-2026-11-16 15:32:21 INFO ========== Login Success ==========
-2026-11-16 15:32:21 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:32:21 INFO ========== Banana Test Started ==========
-2026-11-16 15:32:21 INFO Scenario: Email validation Banana
-2026-11-16 15:32:21 INFO ========== Login Success ==========
-2026-11-16 15:32:21 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:32:21 INFO ========== Apple Test Started ==========
-2026-11-16 15:32:21 INFO Scenario: Email validation Apple
-2026-11-16 15:32:24 INFO ========== Login Success ==========
-2026-11-16 15:32:24 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:32:24 INFO ========== Cherry Test Started ==========
-2026-11-16 15:32:25 INFO Scenario: Email validation Cherry
-2026-11-16 15:32:39 ERROR Click failed -> getByRole('combobox', { name: 'Select a fruit' }). Error: locator.click: Test timeout of 15000ms exceeded.
+2026-11-17 14:38:00 INFO ========== Login Success ==========
+2026-11-17 14:38:00 INFO ========== Login Fixture Completed ==========
+2026-11-17 14:38:00 INFO Select Date: function Date() { [native code] }
+2026-11-17 14:55:42 INFO ========== Login Success ==========
+2026-11-17 14:55:42 INFO ========== Login Fixture Completed ==========
+2026-11-17 14:55:42 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 14:56:57 INFO ========== Login Success ==========
+2026-11-17 14:56:57 INFO ========== Login Fixture Completed ==========
+2026-11-17 14:56:58 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:02:08 INFO ========== Login Success ==========
+2026-11-17 15:02:08 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:02:08 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:02:22 INFO ========== Login Success ==========
+2026-11-17 15:02:22 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:02:22 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:08:00 INFO ========== Login Success ==========
+2026-11-17 15:08:00 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:08:00 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:08:29 INFO ========== Login Success ==========
+2026-11-17 15:08:29 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:08:29 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:23:06 INFO ========== Login Success ==========
+2026-11-17 15:23:06 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:23:06 INFO ========== Login Success ==========
+2026-11-17 15:23:06 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:23:06 INFO ========== Login Success ==========
+2026-11-17 15:23:06 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:23:07 INFO Select Date: Fri Jun 18 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:23:07 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:23:08 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:23:23 INFO ========== Login Success ==========
+2026-11-17 15:23:23 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:23:24 INFO ========== Login Success ==========
+2026-11-17 15:23:24 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:23:24 INFO ========== Login Success ==========
+2026-11-17 15:23:24 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:23:24 INFO Select Date: Fri Jun 18 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:23:36 ERROR Click failed -> getByText('Date Pickers'). Error: locator.click: Test timeout of 15000ms exceeded.
 Call log:
-[2m  - waiting for getByRole('combobox', { name: 'Select a fruit' })[22m
-
-2026-11-16 15:32:40 ERROR Click failed -> getByText('Dropdown Menus'). Error: locator.click: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByText('Dropdown Menus')[22m
-[2m    - locator resolved to <div data-testid="component-card-title" class="tracking-tight text-xl font-bold">Dropdown Menus</div>[22m
+[2m  - waiting for getByText('Date Pickers')[22m
+[2m    - locator resolved to <div data-testid="component-card-title" class="tracking-tight text-xl font-bold">Date Pickers</div>[22m
 [2m  - attempting click action[22m
 [2m    - waiting for element to be visible, enabled and stable[22m
-[2m    - element is visible, enabled and stable[22m
-[2m    - scrolling into view if needed[22m
 [2m  - element was detached from the DOM, retrying[22m
 
-2026-11-16 15:34:23 INFO ========== Login Success ==========
-2026-11-16 15:34:23 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:34:23 INFO ========== Apple Test Started ==========
-2026-11-16 15:34:23 INFO Scenario: Email validation Apple
-2026-11-16 15:34:24 INFO fruit is : Apple
-2026-11-16 15:34:37 ERROR GetInnerText failed -> getByText('Select a fruit').getByRole('combobox'). Error: locator.innerText: Test timeout of 15000ms exceeded.
+2026-11-17 15:25:42 INFO ========== Login Success ==========
+2026-11-17 15:25:42 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:25:42 INFO ========== Login Success ==========
+2026-11-17 15:25:42 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:25:43 INFO Select Date: Fri Jun 18 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:25:43 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:25:43 INFO ========== Login Success ==========
+2026-11-17 15:25:43 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:25:58 INFO ========== Login Success ==========
+2026-11-17 15:25:58 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:25:58 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:26:12 ERROR Click failed -> getByRole('button', { name: 'Go to the Next Month' }). Error: locator.click: Test timeout of 15000ms exceeded.
 Call log:
-[2m  - waiting for getByText('Select a fruit').getByRole('combobox')[22m
-
-2026-11-16 15:35:49 INFO ========== Login Success ==========
-2026-11-16 15:35:49 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:35:49 INFO ========== Banana Test Started ==========
-2026-11-16 15:35:49 INFO Scenario: Email validation Banana
-2026-11-16 15:35:50 INFO fruit is : Banana
-2026-11-16 15:36:00 ERROR GetInnerText failed -> getByText('Select a fruit').getByRole('combobox'). Error: locator.innerText: Test ended.
-Call log:
-[2m  - waiting for getByText('Select a fruit').getByRole('combobox')[22m
-
-2026-11-16 15:36:08 INFO ========== Login Success ==========
-2026-11-16 15:36:08 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:36:08 INFO ========== Banana Test Started ==========
-2026-11-16 15:36:08 INFO Scenario: Email validation Banana
-2026-11-16 15:36:09 INFO fruit is : Banana
-2026-11-16 15:36:23 ERROR GetInnerText failed -> getByText('Select a fruit').getByRole('combobox'). Error: locator.innerText: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByText('Select a fruit').getByRole('combobox')[22m
-
-2026-11-16 15:36:32 INFO ========== Login Success ==========
-2026-11-16 15:36:32 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:36:32 INFO ========== Banana Test Started ==========
-2026-11-16 15:36:32 INFO Scenario: Email validation Banana
-2026-11-16 15:36:43 ERROR Click failed -> getByRole('combobox', { name: 'Select a fruit' }). Error: locator.click: Test ended.
-Call log:
-[2m  - waiting for getByRole('combobox', { name: 'Select a fruit' })[22m
-
-2026-11-16 15:36:50 INFO ========== Login Success ==========
-2026-11-16 15:36:50 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:36:50 INFO ========== Banana Test Started ==========
-2026-11-16 15:36:50 INFO Scenario: Email validation Banana
-2026-11-16 15:36:52 INFO fruit is : Banana
-2026-11-16 15:36:58 ERROR GetInnerText failed -> getByText('Select a fruit').getByRole('combobox'). Error: locator.innerText: Test ended.
-Call log:
-[2m  - waiting for getByText('Select a fruit').getByRole('combobox')[22m
-
-2026-11-16 15:37:04 INFO ========== Login Success ==========
-2026-11-16 15:37:04 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:37:04 INFO ========== Cherry Test Started ==========
-2026-11-16 15:37:04 INFO Scenario: Email validation Cherry
-2026-11-16 15:37:06 INFO fruit is : Cherry
-2026-11-16 15:37:18 ERROR GetInnerText failed -> getByText('Select a fruit').getByRole('combobox'). Error: locator.innerText: Test ended.
-Call log:
-[2m  - waiting for getByText('Select a fruit').getByRole('combobox')[22m
-
-2026-11-16 15:37:25 INFO ========== Login Success ==========
-2026-11-16 15:37:25 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:37:25 INFO ========== Cherry Test Started ==========
-2026-11-16 15:37:25 INFO Scenario: Email validation Cherry
-2026-11-16 15:37:39 ERROR Click failed -> getByRole('combobox', { name: 'Select a fruit' }). Error: locator.click: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('combobox', { name: 'Select a fruit' })[22m
-
-2026-11-16 15:38:00 INFO ========== Login Success ==========
-2026-11-16 15:38:00 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:38:00 INFO ========== Cherry Test Started ==========
-2026-11-16 15:38:00 INFO Scenario: Email validation Cherry
-2026-11-16 15:38:14 ERROR Click failed -> getByRole('combobox', { name: 'Select a fruit' }). Error: locator.click: Test ended.
-Call log:
-[2m  - waiting for getByRole('combobox', { name: 'Select a fruit' })[22m
-
-2026-11-16 15:38:24 INFO ========== Login Success ==========
-2026-11-16 15:38:24 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:38:24 INFO ========== Apple Test Started ==========
-2026-11-16 15:38:24 INFO Scenario: Email validation Apple
-2026-11-16 15:38:26 INFO fruit is : Apple
-2026-11-16 15:38:39 ERROR GetInnerText failed -> getByText('Select a fruit').getByRole('combobox'). Error: locator.innerText: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByText('Select a fruit').getByRole('combobox')[22m
-
-2026-11-16 15:40:28 INFO ========== Login Success ==========
-2026-11-16 15:40:28 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:40:28 INFO ========== Apple Test Started ==========
-2026-11-16 15:40:28 INFO Scenario: Email validation Apple
-2026-11-16 15:40:29 INFO fruit is : Apple
-2026-11-16 15:40:42 ERROR GetInnerText failed -> locator('.fruit-select'). Error: locator.innerText: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for locator('.fruit-select')[22m
-
-2026-11-16 15:41:42 INFO ========== Login Success ==========
-2026-11-16 15:41:42 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:41:42 INFO ========== Apple Test Started ==========
-2026-11-16 15:41:42 INFO Scenario: Email validation Apple
-2026-11-16 15:41:43 INFO fruit is : Apple
-2026-11-16 15:41:55 ERROR GetTextContent failed -> locator('.fruit-select'). Error: locator.textContent: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for locator('.fruit-select')[22m
-
-2026-11-16 15:44:36 INFO ========== Login Success ==========
-2026-11-16 15:44:36 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:44:36 INFO ========== Apple Test Started ==========
-2026-11-16 15:44:36 INFO Scenario: Email validation Apple
-2026-11-16 15:44:38 INFO fruit is : Apple
-2026-11-16 15:44:49 ERROR Click failed -> getByRole('option', { name: 'Apple' }). Error: locator.click: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('option', { name: 'Apple' })[22m
-[2m    - locator resolved to <div role="option" tabindex="-1" data-highlighted="" aria-selected="false" data-state="unchecked" aria-labelledby="radix-_r_6_" data-radix-collection-item="" data-testid="dropdown-option-apple" class="relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50">…</div>[22m
+[2m  - waiting for getByRole('button', { name: 'Go to the Next Month' })[22m
+[2m    - locator resolved to <button type="button" class="rdp-button_next" aria-label="Go to the Next Month">…</button>[22m
 [2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not stable[22m
+[2m    - retrying click action[22m
+[2m    - waiting 20ms[22m
 [2m    - waiting for element to be visible, enabled and stable[22m
 [2m    - element is visible, enabled and stable[22m
 [2m    - scrolling into view if needed[22m
 [2m    - done scrolling[22m
 [2m    - element is not visible[22m
 [2m  - retrying click action[22m
-[2m    - waiting for element to be visible, enabled and stable[22m
-[2m  - element was detached from the DOM, retrying[22m
-
-2026-11-16 15:44:59 INFO ========== Login Success ==========
-2026-11-16 15:44:59 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:44:59 INFO ========== Apple Test Started ==========
-2026-11-16 15:44:59 INFO Scenario: Email validation Apple
-2026-11-16 15:45:01 INFO fruit is : Apple
-2026-11-16 15:45:01 INFO fruitName is : Apple
-2026-11-16 15:45:01 INFO ========== Apple Test Completed ==========
-2026-11-16 15:45:33 INFO ========== Login Success ==========
-2026-11-16 15:45:33 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:45:33 INFO ========== Banana Test Started ==========
-2026-11-16 15:45:33 INFO Scenario: Email validation Banana
-2026-11-16 15:45:34 INFO ========== Login Success ==========
-2026-11-16 15:45:34 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:45:34 INFO ========== Apple Test Started ==========
-2026-11-16 15:45:34 INFO Scenario: Email validation Apple
-2026-11-16 15:45:35 INFO ========== Login Success ==========
-2026-11-16 15:45:35 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:45:35 INFO ========== Cherry Test Started ==========
-2026-11-16 15:45:35 INFO Scenario: Email validation Cherry
-2026-11-16 15:46:01 INFO ========== Login Success ==========
-2026-11-16 15:46:01 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:46:01 INFO ========== Apple Test Started ==========
-2026-11-16 15:46:01 INFO Scenario: Email validation Apple
-2026-11-16 15:46:02 INFO ========== Login Success ==========
-2026-11-16 15:46:02 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:46:02 INFO ========== Banana Test Started ==========
-2026-11-16 15:46:02 INFO Scenario: Email validation Banana
-2026-11-16 15:46:03 INFO ========== Login Success ==========
-2026-11-16 15:46:03 INFO ========== Login Fixture Completed ==========
-2026-11-16 15:46:03 INFO ========== Cherry Test Started ==========
-2026-11-16 15:46:03 INFO Scenario: Email validation Cherry
-2026-11-16 15:46:05 INFO fruit is : Banana
-2026-11-16 15:46:06 INFO fruit is : Cherry
-2026-11-16 15:46:06 INFO fruitName is : Banana
-2026-11-16 15:46:06 INFO ========== Banana Test Completed ==========
-2026-11-16 15:46:06 INFO fruitName is : Cherry
-2026-11-16 15:46:06 INFO ========== Cherry Test Completed ==========
-2026-11-16 15:46:15 ERROR Click failed -> getByText('Dropdown Menus'). Error: locator.click: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByText('Dropdown Menus')[22m
-[2m    - locator resolved to <div data-testid="component-card-title" class="tracking-tight text-xl font-bold">Dropdown Menus</div>[22m
-[2m  - attempting click action[22m
-[2m    - waiting for element to be visible, enabled and stable[22m
-[2m    - element is visible, enabled and stable[22m
-[2m    - scrolling into view if needed[22m
-[2m  - element was detached from the DOM, retrying[22m
-
-2026-11-16 16:25:43 INFO ========== Login Success ==========
-2026-11-16 16:25:43 INFO ========== Login Fixture Completed ==========
-2026-11-16 16:25:43 INFO ========== Apple Test Started ==========
-2026-11-16 16:25:43 INFO Scenario: Email validation Apple
-2026-11-16 16:25:43 INFO Select fruit: Apple
-2026-11-16 16:25:57 ERROR Click failed -> getByRole('combobox', { name: 'Select a fruit' }). Error: locator.click: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('combobox', { name: 'Select a fruit' })[22m
-
-2026-11-16 16:26:05 INFO ========== Login Success ==========
-2026-11-16 16:26:05 INFO ========== Login Fixture Completed ==========
-2026-11-16 16:26:05 INFO ========== Apple Test Started ==========
-2026-11-16 16:26:05 INFO Scenario: Email validation Apple
-2026-11-16 16:26:05 INFO Select fruit: Apple
-2026-11-16 16:26:22 INFO ========== Login Success ==========
-2026-11-16 16:26:22 INFO ========== Login Fixture Completed ==========
-2026-11-16 16:26:22 INFO ========== Apple Test Started ==========
-2026-11-16 16:26:22 INFO Scenario: Email validation Apple
-2026-11-16 16:26:23 INFO Select fruit: Apple
-2026-11-16 16:26:36 ERROR Click failed -> getByRole('combobox', { name: 'Select a fruit' }). Error: locator.click: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('combobox', { name: 'Select a fruit' })[22m
-
-2026-11-16 16:27:12 INFO ========== Login Success ==========
-2026-11-16 16:27:12 INFO ========== Login Fixture Completed ==========
-2026-11-16 16:27:12 INFO ========== Banana Test Started ==========
-2026-11-16 16:27:12 INFO Scenario: Email validation Banana
-2026-11-16 16:27:12 INFO Select fruit: Banana
-2026-11-16 16:27:14 INFO Selected fruit: Banana
-2026-11-16 16:27:14 INFO ========== Banana Test Completed ==========
-2026-11-16 16:27:24 INFO ========== Login Success ==========
-2026-11-16 16:27:24 INFO ========== Login Fixture Completed ==========
-2026-11-16 16:27:24 INFO ========== Apple Test Started ==========
-2026-11-16 16:27:24 INFO Scenario: Email validation Apple
-2026-11-16 16:27:24 INFO Select fruit: Apple
-2026-11-16 16:27:26 INFO Selected fruit: Apple
-2026-11-16 16:27:26 INFO ========== Apple Test Completed ==========
-2026-11-16 17:09:47 INFO ========== Login Success ==========
-2026-11-16 17:09:47 INFO ========== Login Fixture Completed ==========
-2026-11-16 17:09:47 INFO Select fruit: Banana
-2026-11-16 17:09:48 INFO Selected fruit: Banana
-2026-11-16 17:09:54 INFO ========== Login Success ==========
-2026-11-16 17:09:54 INFO ========== Login Fixture Completed ==========
-2026-11-16 17:09:56 INFO inputEmail is : abc@gmail.com
-2026-11-16 17:09:56 INFO inputEmailAfterClear is : 
-2026-11-16 17:09:57 INFO validMessage is : Email valid: Yes
-2026-11-16 17:10:46 INFO ========== Login Success ==========
-2026-11-16 17:10:46 INFO ========== Login Fixture Completed ==========
-2026-11-16 17:10:46 INFO Select fruit: Apple
-2026-11-16 17:10:47 INFO Selected fruit: Apple
-2026-11-16 18:08:23 INFO ========== Login Success ==========
-2026-11-16 18:08:23 INFO ========== Login Fixture Completed ==========
-2026-11-16 18:10:19 INFO ========== Login Success ==========
-2026-11-16 18:10:19 INFO ========== Login Fixture Completed ==========
-2026-11-16 18:10:29 ERROR BoundingBox failed -> locator('#single-slider'). Error: locator.boundingBox: Test ended.
-Call log:
-[2m  - waiting for locator('#single-slider')[22m
-
-2026-11-16 18:10:54 INFO ========== Login Success ==========
-2026-11-16 18:10:54 INFO ========== Login Fixture Completed ==========
-2026-11-16 18:11:08 ERROR BoundingBox failed -> locator('#single-slider'). Error: locator.boundingBox: Test ended.
-Call log:
-[2m  - waiting for locator('#single-slider')[22m
-
-2026-11-16 18:11:14 INFO ========== Login Success ==========
-2026-11-16 18:11:14 INFO ========== Login Fixture Completed ==========
-2026-11-16 18:11:22 ERROR BoundingBox failed -> locator('#single-slider'). Error: locator.boundingBox: Test ended.
-Call log:
-[2m  - waiting for locator('#single-slider')[22m
-
-2026-11-16 18:11:28 INFO ========== Login Success ==========
-2026-11-16 18:11:28 INFO ========== Login Fixture Completed ==========
-2026-11-16 18:11:43 ERROR BoundingBox failed -> locator('#single-slider'). Error: locator.boundingBox: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for locator('#single-slider')[22m
-
-2026-11-16 18:12:33 INFO ========== Login Success ==========
-2026-11-16 18:12:33 INFO ========== Login Fixture Completed ==========
-2026-11-16 18:12:47 ERROR BoundingBox failed -> locator('#single-slider'). Error: locator.boundingBox: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for locator('#single-slider')[22m
-
-2026-11-16 18:14:24 INFO ========== Login Success ==========
-2026-11-16 18:14:24 INFO ========== Login Fixture Completed ==========
-2026-11-16 18:15:04 INFO ========== Login Success ==========
-2026-11-16 18:15:04 INFO ========== Login Fixture Completed ==========
-2026-11-16 18:16:10 INFO ========== Login Success ==========
-2026-11-16 18:16:10 INFO ========== Login Fixture Completed ==========
-2026-11-16 18:16:24 ERROR GetInnerText failed -> getByText('Single Value Slider').locator('.mt-2'). Error: locator.innerText: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByText('Single Value Slider').locator('.mt-2')[22m
-
-2026-11-16 18:20:06 INFO ========== Login Success ==========
-2026-11-16 18:20:06 INFO ========== Login Fixture Completed ==========
-2026-11-16 18:53:22 INFO ========== Login Success ==========
-2026-11-16 18:53:22 INFO ========== Login Fixture Completed ==========
-2026-11-16 19:13:19 INFO ========== Login Success ==========
-2026-11-16 19:13:19 INFO ========== Login Fixture Completed ==========
-2026-11-16 19:14:15 INFO ========== Login Success ==========
-2026-11-16 19:14:15 INFO ========== Login Fixture Completed ==========
-2026-11-16 19:20:57 INFO ========== Login Success ==========
-2026-11-16 19:20:57 INFO ========== Login Fixture Completed ==========
-2026-11-16 22:41:41 INFO ========== Login Success ==========
-2026-11-16 22:41:41 INFO ========== Login Fixture Completed ==========
-2026-11-16 22:42:29 INFO ========== Login Success ==========
-2026-11-16 22:42:29 INFO ========== Login Fixture Completed ==========
-2026-11-16 22:42:29 INFO Select Date: August 2026
-2026-11-16 22:42:43 INFO ========== Login Success ==========
-2026-11-16 22:42:43 INFO ========== Login Fixture Completed ==========
-2026-11-16 22:42:43 INFO Select Date: August 2026
-2026-11-16 22:48:04 INFO ========== Login Success ==========
-2026-11-16 22:48:04 INFO ========== Login Fixture Completed ==========
-2026-11-16 22:48:04 INFO Select Date: August 2026
-2026-11-16 22:51:47 INFO ========== Login Success ==========
-2026-11-16 22:51:47 INFO ========== Login Fixture Completed ==========
-2026-11-16 22:51:47 INFO Select Date: 8 August 2026
-2026-11-16 22:52:00 INFO ========== Login Success ==========
-2026-11-16 22:52:00 INFO ========== Login Fixture Completed ==========
-2026-11-16 22:52:00 INFO Select Date: 8 August 2026
-2026-11-16 23:11:57 INFO ========== Login Success ==========
-2026-11-16 23:11:57 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:11:57 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:12:25 INFO ========== Login Success ==========
-2026-11-16 23:12:25 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:12:25 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:14:40 INFO ========== Login Success ==========
-2026-11-16 23:14:40 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:14:40 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:14:56 INFO ========== Login Success ==========
-2026-11-16 23:14:56 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:14:56 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:36:10 INFO ========== Login Success ==========
-2026-11-16 23:36:10 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:36:10 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:36:12 INFO December 2026
-2026-11-16 23:37:15 INFO ========== Login Success ==========
-2026-11-16 23:37:15 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:37:16 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:37:17 INFO December 2026
-2026-11-16 23:44:37 INFO ========== Login Success ==========
-2026-11-16 23:44:37 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:44:37 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:44:39 INFO December 2026
-2026-11-16 23:46:26 INFO ========== Login Success ==========
-2026-11-16 23:46:26 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:46:27 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:46:29 INFO December 2026
-2026-11-16 23:48:03 INFO ========== Login Success ==========
-2026-11-16 23:48:03 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:48:04 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:48:15 INFO ========== Login Success ==========
-2026-11-16 23:48:15 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:48:15 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:48:17 INFO December 2026
-2026-11-16 23:48:35 INFO ========== Login Success ==========
-2026-11-16 23:48:35 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:48:36 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:48:50 ERROR Click failed -> getByRole('button', { name: 'Go to the Next Month' }). Error: locator.click: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Go to the Next Month' })[22m
-[2m    - locator resolved to <button type="button" class="rdp-button_next" aria-label="Go to the Next Month">…</button>[22m
-[2m  - attempting click action[22m
-[2m    2 × waiting for element to be visible, enabled and stable[22m
-[2m      - element is not stable[22m
-[2m    - retrying click action[22m
-[2m    - waiting 20ms[22m
-[2m    - waiting for element to be visible, enabled and stable[22m
-[2m  - element was detached from the DOM, retrying[22m
-
-2026-11-16 23:48:57 INFO ========== Login Success ==========
-2026-11-16 23:48:57 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:48:58 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:49:12 ERROR Click failed -> getByRole('button', { name: 'Go to the Next Month' }). Error: locator.click: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Go to the Next Month' })[22m
-[2m    - locator resolved to <button type="button" class="rdp-button_next" aria-label="Go to the Next Month">…</button>[22m
-[2m  - attempting click action[22m
-[2m    2 × waiting for element to be visible, enabled and stable[22m
-[2m      - element is not stable[22m
-[2m    - retrying click action[22m
-[2m    - waiting 20ms[22m
-[2m    - waiting for element to be visible, enabled and stable[22m
-[2m    - element is not stable[22m
-[2m  - retrying click action[22m
 [2m    - waiting 100ms[22m
 [2m    - waiting for element to be visible, enabled and stable[22m
 [2m  - element was detached from the DOM, retrying[22m
 
-2026-11-16 23:49:20 INFO ========== Login Success ==========
-2026-11-16 23:49:20 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:49:21 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:49:34 INFO ========== Login Success ==========
-2026-11-16 23:49:34 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:49:34 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:49:35 INFO December 2026
-2026-11-16 23:49:47 INFO ========== Login Success ==========
-2026-11-16 23:49:47 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:49:48 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:50:02 INFO ========== Login Success ==========
-2026-11-16 23:50:02 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:50:02 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:50:04 INFO December 2026
-2026-11-16 23:50:16 ERROR GetInnerText failed -> getByTestId('selected-date-display'). Error: locator.innerText: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByTestId('selected-date-display')[22m
-
-2026-11-16 23:50:22 INFO ========== Login Success ==========
-2026-11-16 23:50:22 INFO ========== Login Fixture Completed ==========
-2026-11-16 23:50:22 INFO Select Date: function Date() { [native code] }
-2026-11-16 23:50:24 INFO December 2026
+2026-11-17 15:26:19 INFO ========== Login Success ==========
+2026-11-17 15:26:19 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:26:19 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:28:10 INFO ========== Login Success ==========
+2026-11-17 15:28:10 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:28:11 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:28:43 INFO ========== Login Success ==========
+2026-11-17 15:28:43 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:28:44 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:32:08 INFO ========== Login Success ==========
+2026-11-17 15:32:08 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:32:08 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:35:34 INFO ========== Login Success ==========
+2026-11-17 15:35:34 INFO ========== Login Success ==========
+2026-11-17 15:35:34 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:35:34 INFO ========== Login Success ==========
+2026-11-17 15:35:34 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:35:34 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:35:35 INFO Select Date: Fri Jun 18 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:35:35 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:35:35 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:35:36 INFO ========== Login Success ==========
+2026-11-17 15:35:36 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:35:36 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
+2026-11-17 15:35:43 INFO ========== Login Success ==========
+2026-11-17 15:35:43 INFO ========== Login Fixture Completed ==========
+2026-11-17 15:35:44 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
