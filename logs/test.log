@@ -96,3 +96,7 @@ Call log:
 [2m  - Expect "toBeVisible" getByTitle('Sign in · Acme ID') with timeout 5000ms[22m
 [2m  - waiting for getByTitle('Sign in · Acme ID')[22m
 
+2026-11-18 16:46:35 ERROR AssertEqual failed -> actual: "Subscribed abc@gmail.con to the weekly digest", expected: "Subscribed abc@gmail.com to the weekly digest". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+
+Expected: [32m"Subscribed abc@gmail.co[7mm[27m to the weekly digest"[39m
+Received: [31m"Subscribed abc@gmail.co[7mn[27m to the weekly digest"[39m

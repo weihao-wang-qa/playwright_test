@@ -12,6 +12,7 @@ import { FileDownload } from "../pages/downloadFilePage";
 import { Dialog } from "../pages/dialogPage";
 import { Dropdown } from "../pages/selectedPage";
 import { NewPage } from "../pages/newPage";
+import { Iframe } from "../pages/iframe";
 
 export class PageManager {
   private _textFields?: TextFields;
@@ -26,8 +27,17 @@ export class PageManager {
   private _dialog?: Dialog;
   private _dropdown?: Dropdown;
   private _newPage?: NewPage;
+  private _iframe?: Iframe;
 
   constructor(private page: Page) {}
+
+  get iframe(): Iframe {
+    if (!this._iframe) {
+      this._iframe = new Iframe(this.page);
+    }
+
+    return this._iframe;
+  }
 
   get newPage(): NewPage {
     if (!this._newPage) {
