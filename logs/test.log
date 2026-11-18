@@ -100,3 +100,4 @@ Call log:
 
 Expected: [32m"Subscribed abc@gmail.co[7mm[27m to the weekly digest"[39m
 Received: [31m"Subscribed abc@gmail.co[7mn[27m to the weekly digest"[39m
+2026-11-18 23:06:42 INFO [object Object]

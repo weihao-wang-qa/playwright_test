@@ -40,7 +40,7 @@ export const test = base.extend<UiFixtures>({
       }
 
       const url = process.env.CONDUIT_API_URL + "/api/users/login";
-      const token = apiManager.loginConduit.loginConduitAndGetToken(
+      const token = await apiManager.loginConduit.loginConduitAndGetToken(
         url,
         email,
         password,
