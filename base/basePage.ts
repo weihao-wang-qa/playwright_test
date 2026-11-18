@@ -529,4 +529,18 @@ export class BasePage {
   insertKeyboardText(text: string): Promise<void> {
     return this.page.keyboard.insertText(text);
   }
+
+  async mockResponse(
+    url: string | RegExp,
+    mockResponse: unknown,
+    status = 200,
+  ): Promise<void> {
+    await this.page.route(url, async (route) => {
+      await route.fulfill({
+        status,
+        contentType: "application/json",
+        body: JSON.stringify(mockResponse),
+      });
+    });
+  }
 }

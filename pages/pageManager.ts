@@ -1,4 +1,3 @@
-import { BasePage } from "../base/basePage";
 import { type Page } from "@playwright/test";
 import { TextFields } from "./testFieldsPage";
 import { NavigatePage } from "../pages/navigatePage";

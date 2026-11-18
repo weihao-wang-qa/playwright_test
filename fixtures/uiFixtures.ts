@@ -1,9 +1,11 @@
-import { test as base, Page } from "@playwright/test";
+import { test as base, Page, APIRequestContext } from "@playwright/test";
 import { LoginPage } from "../pages/loginPage";
+import { ApiManager } from "../apis/apiManager";
 import logger from "../utils/logger";
 
 type UiFixtures = {
   loggedInPage: Page;
+  loggedInConduit: APIRequestContext;
 };
 // 扩展 Playwright 原生 Fixture
 export const test = base.extend<UiFixtures>({
@@ -23,6 +25,41 @@ export const test = base.extend<UiFixtures>({
     logger.info("========== Login Fixture Completed ==========");
     // 3. 将登录后的 Page 提供给测试用例
     await use(page);
+  },
+  loggedInConduit: async ({ playwright }, use) => {
+    const loginApi = await playwright.request.newContext();
+    try {
+      const apiManager = new ApiManager(loginApi);
+      const baseApiUrl = process.env.CONDUIT_API_URL;
+      const email = process.env.CONDUIT_EMAIL;
+      const password = process.env.CONDUIT_PASSWORD;
+      if (!baseApiUrl || !email || !password) {
+        throw new Error(
+          "缺少CONDUIT_API_URL 或者 缺少CONDUIT_EMAIL 或 CONDUIT_PASSWORD，请检查 .env 文件。",
+        );
+      }
+
+      const url = process.env.CONDUIT_API_URL + "/api/users/login";
+      const token = apiManager.loginConduit.loginConduitAndGetToken(
+        url,
+        email,
+        password,
+      );
+
+      const api = await playwright.request.newContext({
+        extraHTTPHeaders: {
+          Authorization: `Token ${token}`,
+        },
+      });
+
+      try {
+        await use(api);
+      } finally {
+        await api.dispose();
+      }
+    } finally {
+      await loginApi.dispose();
+    }
   },
 });
 
