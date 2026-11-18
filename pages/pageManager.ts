@@ -9,6 +9,7 @@ import { TablePage } from "../pages/tablesPage";
 import { Tooltips } from "../pages/tooltipsPage";
 import { FIleUpload } from "../pages/fileUpload";
 import { FileDownload } from "../pages/downloadFilePage";
+import { Dialog } from "../pages/dialogPage";
 
 export class PageManager {
   private _textFields?: TextFields;
@@ -20,8 +21,17 @@ export class PageManager {
   private _tooltips?: Tooltips;
   private _fIleUpload?: FIleUpload;
   private _fileDownload?: FileDownload;
+  private _dialog?: Dialog;
 
   constructor(private page: Page) {}
+
+  get dialog(): Dialog {
+    if (!this._dialog) {
+      this._dialog = new Dialog(this.page);
+    }
+
+    return this._dialog;
+  }
 
   get fileDownload(): FileDownload {
     if (!this._fileDownload) {

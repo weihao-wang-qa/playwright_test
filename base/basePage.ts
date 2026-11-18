@@ -438,14 +438,29 @@ export class BasePage {
     return this.withDialog(trigger, (dialog) => dialog.dismiss());
   }
 
-  sendDialogText(trigger: () => Promise<void>, text: string): Promise<void> {
-    return this.withDialog(trigger, (dialog) => dialog.accept(text));
+  sendDialogTextAndGetMessage(
+    trigger: () => Promise<void>,
+    text: string,
+  ): Promise<string> {
+    return this.withDialog(trigger, async (dialog) => {
+      const message = dialog.message();
+      await dialog.accept(text);
+      return message;
+    });
   }
 
   dismissDialogAndGetMessage(trigger: () => Promise<void>): Promise<string> {
     return this.withDialog(trigger, async (dialog) => {
       const message = dialog.message();
       await dialog.dismiss();
+      return message;
+    });
+  }
+
+  acceptDialogAndGetMessage(trigger: () => Promise<void>): Promise<string> {
+    return this.withDialog(trigger, async (dialog) => {
+      const message = dialog.message();
+      await dialog.accept();
       return message;
     });
   }

@@ -1,774 +1,83 @@
-2026-11-17 14:38:00 INFO ========== Login Success ==========
-2026-11-17 14:38:00 INFO ========== Login Fixture Completed ==========
-2026-11-17 14:38:00 INFO Select Date: function Date() { [native code] }
-2026-11-17 14:55:42 INFO ========== Login Success ==========
-2026-11-17 14:55:42 INFO ========== Login Fixture Completed ==========
-2026-11-17 14:55:42 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 14:56:57 INFO ========== Login Success ==========
-2026-11-17 14:56:57 INFO ========== Login Fixture Completed ==========
-2026-11-17 14:56:58 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:02:08 INFO ========== Login Success ==========
-2026-11-17 15:02:08 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:02:08 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:02:22 INFO ========== Login Success ==========
-2026-11-17 15:02:22 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:02:22 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:08:00 INFO ========== Login Success ==========
-2026-11-17 15:08:00 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:08:00 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:08:29 INFO ========== Login Success ==========
-2026-11-17 15:08:29 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:08:29 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:23:06 INFO ========== Login Success ==========
-2026-11-17 15:23:06 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:23:06 INFO ========== Login Success ==========
-2026-11-17 15:23:06 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:23:06 INFO ========== Login Success ==========
-2026-11-17 15:23:06 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:23:07 INFO Select Date: Fri Jun 18 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:23:07 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:23:08 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:23:23 INFO ========== Login Success ==========
-2026-11-17 15:23:23 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:23:24 INFO ========== Login Success ==========
-2026-11-17 15:23:24 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:23:24 INFO ========== Login Success ==========
-2026-11-17 15:23:24 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:23:24 INFO Select Date: Fri Jun 18 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:23:36 ERROR Click failed -> getByText('Date Pickers'). Error: locator.click: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByText('Date Pickers')[22m
-[2m    - locator resolved to <div data-testid="component-card-title" class="tracking-tight text-xl font-bold">Date Pickers</div>[22m
-[2m  - attempting click action[22m
-[2m    - waiting for element to be visible, enabled and stable[22m
-[2m  - element was detached from the DOM, retrying[22m
+2026-11-18 11:22:00 INFO This is an alert dialog
+2026-11-18 11:27:20 INFO This is an alert dialog
+2026-11-18 11:27:21 INFO Do you want to continue?
+2026-11-18 11:28:55 INFO This is an alert dialog
+2026-11-18 11:28:55 INFO Do you want to continue?
+2026-11-18 11:34:32 INFO This is an alert dialog
+2026-11-18 11:34:32 INFO Do you want to continue?
+2026-11-18 11:40:57 INFO This is an alert dialog
+2026-11-18 11:40:58 INFO Do you want to continue?
+2026-11-18 11:41:47 INFO This is an alert dialog
+2026-11-18 11:41:47 INFO Do you want to continue?
+2026-11-18 11:41:47 ERROR AssertEqual failed -> actual: "Confirm accepted", expected: "Hello, testMsg". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
 
-2026-11-17 15:25:42 INFO ========== Login Success ==========
-2026-11-17 15:25:42 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:25:42 INFO ========== Login Success ==========
-2026-11-17 15:25:42 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:25:43 INFO Select Date: Fri Jun 18 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:25:43 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:25:43 INFO ========== Login Success ==========
-2026-11-17 15:25:43 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:25:58 INFO ========== Login Success ==========
-2026-11-17 15:25:58 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:25:58 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:26:12 ERROR Click failed -> getByRole('button', { name: 'Go to the Next Month' }). Error: locator.click: Test timeout of 15000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Go to the Next Month' })[22m
-[2m    - locator resolved to <button type="button" class="rdp-button_next" aria-label="Go to the Next Month">…</button>[22m
-[2m  - attempting click action[22m
-[2m    2 × waiting for element to be visible, enabled and stable[22m
-[2m      - element is not stable[22m
-[2m    - retrying click action[22m
-[2m    - waiting 20ms[22m
-[2m    - waiting for element to be visible, enabled and stable[22m
-[2m    - element is visible, enabled and stable[22m
-[2m    - scrolling into view if needed[22m
-[2m    - done scrolling[22m
-[2m    - element is not visible[22m
-[2m  - retrying click action[22m
-[2m    - waiting 100ms[22m
-[2m    - waiting for element to be visible, enabled and stable[22m
-[2m  - element was detached from the DOM, retrying[22m
+Expected: [32m"Hello, testMsg"[39m
+Received: [31m"Confirm accepted"[39m
+2026-11-18 11:41:47 INFO Do you want to continue?
+2026-11-18 11:43:23 INFO This is an alert dialog
+2026-11-18 11:43:23 INFO Do you want to continue?
+2026-11-18 11:43:23 ERROR AssertEqual failed -> actual: "Confirm accepted", expected: "Hello, testMsg". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
 
-2026-11-17 15:26:19 INFO ========== Login Success ==========
-2026-11-17 15:26:19 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:26:19 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:28:10 INFO ========== Login Success ==========
-2026-11-17 15:28:10 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:28:11 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:28:43 INFO ========== Login Success ==========
-2026-11-17 15:28:43 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:28:44 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:32:08 INFO ========== Login Success ==========
-2026-11-17 15:32:08 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:32:08 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:35:34 INFO ========== Login Success ==========
-2026-11-17 15:35:34 INFO ========== Login Success ==========
-2026-11-17 15:35:34 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:35:34 INFO ========== Login Success ==========
-2026-11-17 15:35:34 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:35:34 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:35:35 INFO Select Date: Fri Jun 18 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:35:35 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:35:35 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:35:36 INFO ========== Login Success ==========
-2026-11-17 15:35:36 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:35:36 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 15:35:43 INFO ========== Login Success ==========
-2026-11-17 15:35:43 INFO ========== Login Fixture Completed ==========
-2026-11-17 15:35:44 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 16:17:19 INFO ========== Login Success ==========
-2026-11-17 16:17:19 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:47:22 INFO ========== Login Success ==========
-2026-11-17 16:47:22 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:48:41 INFO ========== Login Success ==========
-2026-11-17 16:48:41 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:49:33 INFO ========== Login Success ==========
-2026-11-17 16:49:33 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:49:46 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
-Call log:
-[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
+Expected: [32m"Hello, testMsg"[39m
+Received: [31m"Confirm accepted"[39m
+2026-11-18 11:43:23 INFO Do you want to continue?
+2026-11-18 11:44:36 INFO This is an alert dialog
+2026-11-18 11:44:36 INFO Do you want to continue?
+2026-11-18 11:44:36 ERROR AssertEqual failed -> actual: "Hello, testMag", expected: "Hello, testMsg". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
 
-2026-11-17 16:49:52 INFO ========== Login Success ==========
-2026-11-17 16:49:52 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:50:49 INFO ========== Login Success ==========
-2026-11-17 16:50:49 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:51:02 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
-Call log:
-[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
+Expected: [32m"Hello, testM[7ms[27mg"[39m
+Received: [31m"Hello, testM[7ma[27mg"[39m
+2026-11-18 11:44:36 INFO What is your name?
+2026-11-18 11:44:56 INFO This is an alert dialog
+2026-11-18 11:44:56 INFO Do you want to continue?
+2026-11-18 11:44:56 INFO What is your name?
+2026-11-18 12:01:40 INFO This is an alert dialog
+2026-11-18 12:01:40 INFO Do you want to continue?
+2026-11-18 12:01:40 INFO What is your name?
+2026-11-18 12:01:40 ERROR GetInnerText failed -> getByRole('status'). Error: locator.innerText: Error: strict mode violation: getByRole('status') resolved to 2 elements:
+    1) <p role="status" class="result" data-testid="dialog-result">Hello, testMsg</p> aka getByTestId('dialog-result')
+    2) <p role="status" class="result">report.pdf deleted</p> aka getByText('report.pdf deleted')
 
-2026-11-17 16:51:09 INFO ========== Login Success ==========
-2026-11-17 16:51:09 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:52:23 INFO ========== Login Success ==========
-2026-11-17 16:52:23 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:52:48 INFO ========== Login Success ==========
-2026-11-17 16:52:48 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:54:25 INFO ========== Login Success ==========
-2026-11-17 16:54:25 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:54:34 ERROR GetInnerText failed -> getByTestId('selected-rows'). Error: locator.innerText: Test ended.
 Call log:
-[2m  - waiting for getByTestId('selected-rows')[22m
+[2m  - waiting for getByRole('status')[22m
 
-2026-11-17 16:54:42 INFO ========== Login Success ==========
-2026-11-17 16:54:42 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:54:47 ERROR GetInnerText failed -> getByTestId('selected-rows'). Error: locator.innerText: Test ended.
+2026-11-18 12:03:04 INFO This is an alert dialog
+2026-11-18 12:03:04 INFO Do you want to continue?
+2026-11-18 12:03:04 INFO What is your name?
+2026-11-18 12:03:05 INFO Delete report.pdf? This cannot be undone.
+2026-11-18 12:25:30 INFO This is an alert dialog
+2026-11-18 12:25:30 INFO Do you want to continue?
+2026-11-18 12:25:31 INFO What is your name?
+2026-11-18 12:25:31 INFO Delete report.pdf? This cannot be undone.
+2026-11-18 12:26:13 ERROR Click failed -> getByRole('button', { name: 'Delete account' }). Error: locator.click: Test timeout of 30000ms exceeded.
 Call log:
-[2m  - waiting for getByTestId('selected-rows')[22m
-
-2026-11-17 16:54:59 INFO ========== Login Success ==========
-2026-11-17 16:54:59 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:55:14 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
-Call log:
-[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
-
-2026-11-17 16:55:23 INFO ========== Login Success ==========
-2026-11-17 16:55:24 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:55:43 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
-Call log:
-[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
-
-2026-11-17 16:55:57 INFO ========== Login Success ==========
-2026-11-17 16:55:57 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:56:35 INFO ========== Login Success ==========
-2026-11-17 16:56:35 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:57:56 INFO ========== Login Success ==========
-2026-11-17 16:57:56 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:58:26 INFO ========== Login Success ==========
-2026-11-17 16:58:26 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:59:11 INFO ========== Login Success ==========
-2026-11-17 16:59:11 INFO ========== Login Fixture Completed ==========
-2026-11-17 16:59:23 ERROR GetInnerText failed -> getByTestId('selected-rows'). Error: locator.innerText: Test ended.
-Call log:
-[2m  - waiting for getByTestId('selected-rows')[22m
-
-2026-11-17 16:59:30 INFO ========== Login Success ==========
-2026-11-17 16:59:30 INFO ========== Login Fixture Completed ==========
-2026-11-17 17:17:27 INFO ========== Login Success ==========
-2026-11-17 17:17:27 INFO ========== Login Fixture Completed ==========
-2026-11-17 17:17:27 INFO ========== Login Success ==========
-2026-11-17 17:17:27 INFO ========== Login Fixture Completed ==========
-2026-11-17 17:17:28 INFO ========== Login Success ==========
-2026-11-17 17:17:28 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:14:05 INFO ========== Login Success ==========
-2026-11-17 18:14:05 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:14:06 INFO ========== Login Success ==========
-2026-11-17 18:14:06 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:14:06 INFO ========== Login Success ==========
-2026-11-17 18:14:06 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:14:24 INFO ========== Login Success ==========
-2026-11-17 18:14:24 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:27:02 INFO ========== Login Success ==========
-2026-11-17 18:27:02 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:27:03 INFO ========== Login Success ==========
-2026-11-17 18:27:03 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:27:03 INFO Select Date: Fri Dec 18 2026 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 18:27:03 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 18:27:05 INFO ========== Login Success ==========
-2026-11-17 18:27:05 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:27:05 INFO Select Date: Fri Jun 18 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 18:27:32 ERROR Click failed -> getByRole('button', { name: 'Go to the Previous Month' }). Error: locator.click: Test timeout of 30000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Go to the Previous Month' })[22m
-[2m    - locator resolved to <button type="button" class="rdp-button_previous" aria-label="Go to the Previous Month">…</button>[22m
+[2m  - waiting for getByRole('button', { name: 'Delete account' })[22m
+[2m    - locator resolved to <button type="button" class="danger">Delete account</button>[22m
 [2m  - attempting click action[22m
 [2m    - waiting for element to be visible, enabled and stable[22m
 [2m    - element is visible, enabled and stable[22m
 [2m    - scrolling into view if needed[22m
 [2m    - done scrolling[22m
-[2m  - element was detached from the DOM, retrying[22m
+[2m    - performing click action[22m
 
-2026-11-17 18:27:41 INFO ========== Login Success ==========
-2026-11-17 18:27:41 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:27:41 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 18:28:12 ERROR Click failed -> getByRole('button', { name: 'Go to the Next Month' }). Error: locator.click: Test timeout of 30000ms exceeded.
+2026-11-18 12:27:23 INFO This is an alert dialog
+2026-11-18 12:27:23 INFO Do you want to continue?
+2026-11-18 12:27:23 INFO What is your name?
+2026-11-18 12:27:23 INFO Delete report.pdf? This cannot be undone.
+2026-11-18 12:28:07 ERROR Click failed -> getByRole('button', { name: 'Delete account' }). Error: locator.click: Test timeout of 30000ms exceeded.
 Call log:
-[2m  - waiting for getByRole('button', { name: 'Go to the Next Month' })[22m
-[2m    - locator resolved to <button type="button" class="rdp-button_next" aria-label="Go to the Next Month">…</button>[22m
+[2m  - waiting for getByRole('button', { name: 'Delete account' })[22m
+[2m    - locator resolved to <button type="button" class="danger">Delete account</button>[22m
 [2m  - attempting click action[22m
 [2m    - waiting for element to be visible, enabled and stable[22m
 [2m    - element is visible, enabled and stable[22m
 [2m    - scrolling into view if needed[22m
-[2m  - element was detached from the DOM, retrying[22m
-
-2026-11-17 18:28:48 INFO ========== Login Success ==========
-2026-11-17 18:28:48 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:28:48 INFO Select start Date: Tue May 18 2027 08:00:00 GMT+0800 (马来西亚时间), end Date:Sat Jun 05 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 18:29:04 INFO ========== Login Success ==========
-2026-11-17 18:29:04 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:29:04 INFO ========== Login Success ==========
-2026-11-17 18:29:04 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:29:06 INFO ========== Login Success ==========
-2026-11-17 18:29:06 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:29:44 INFO ========== Login Success ==========
-2026-11-17 18:29:44 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:29:45 INFO ========== Login Success ==========
-2026-11-17 18:29:45 INFO ========== Login Success ==========
-2026-11-17 18:29:45 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:29:45 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:29:46 INFO Select Date: Thu Dec 18 2025 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 18:30:24 INFO ========== Login Success ==========
-2026-11-17 18:30:24 INFO ========== Login Success ==========
-2026-11-17 18:30:24 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:30:24 INFO ========== Login Success ==========
-2026-11-17 18:30:24 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:30:24 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:30:25 INFO Select Date: Fri Jun 18 2027 08:00:00 GMT+0800 (马来西亚时间)
-2026-11-17 18:38:31 INFO ========== Login Success ==========
-2026-11-17 18:38:31 INFO ========== Login Success ==========
-2026-11-17 18:38:31 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:38:31 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:38:32 INFO Select fruit: Apple
-2026-11-17 18:38:32 INFO ========== Login Success ==========
-2026-11-17 18:38:32 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:38:33 INFO Select fruit: Cherry
-2026-11-17 18:38:36 INFO Selected fruit: Apple
-2026-11-17 18:38:57 ERROR Click failed -> getByRole('combobox', { name: 'Select a fruit' }). Error: locator.click: Test ended.
-Call log:
-[2m  - waiting for getByRole('combobox', { name: 'Select a fruit' })[22m
-
-2026-11-17 18:39:10 INFO ========== Login Success ==========
-2026-11-17 18:39:10 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:39:20 INFO ========== Login Success ==========
-2026-11-17 18:39:20 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:39:30 INFO ========== Login Success ==========
-2026-11-17 18:39:30 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:39:41 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
-Call log:
-[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
-
-2026-11-17 18:39:52 INFO ========== Login Success ==========
-2026-11-17 18:39:52 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:39:53 INFO ========== Login Success ==========
-2026-11-17 18:39:53 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:39:54 INFO ========== Login Success ==========
-2026-11-17 18:39:55 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:39:55 INFO inputEmail is : abc@163.com
-2026-11-17 18:39:55 INFO inputEmailAfterClear is : 
-2026-11-17 18:39:56 INFO validMessage is : Email valid: Yes
-2026-11-17 18:40:12 INFO ========== Login Success ==========
-2026-11-17 18:40:12 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:58:59 INFO ========== Login Success ==========
-2026-11-17 18:58:59 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:59:01 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 18:59:01 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 18:59:21 INFO ========== Login Success ==========
-2026-11-17 18:59:21 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:59:23 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 18:59:23 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 18:59:30 INFO ========== Login Success ==========
-2026-11-17 18:59:30 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:59:40 INFO ========== Login Success ==========
-2026-11-17 18:59:40 INFO ========== Login Fixture Completed ==========
-2026-11-17 18:59:54 INFO ========== Login Success ==========
-2026-11-17 18:59:54 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:00:04 INFO ========== Login Success ==========
-2026-11-17 19:00:04 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:00:07 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:00:07 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:00:39 INFO ========== Login Success ==========
-2026-11-17 19:00:39 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:01:42 INFO ========== Login Success ==========
-2026-11-17 19:01:42 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:01:53 INFO ========== Login Success ==========
-2026-11-17 19:01:53 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:01:55 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:01:55 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:02:39 INFO ========== Login Success ==========
-2026-11-17 19:02:39 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:06:09 INFO ========== Login Success ==========
-2026-11-17 19:06:09 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:06:21 INFO ========== Login Success ==========
-2026-11-17 19:06:21 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:07:49 INFO ========== Login Success ==========
-2026-11-17 19:07:49 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:07:50 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:07:50 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:07:53 INFO ========== Login Success ==========
-2026-11-17 19:07:53 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:07:54 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:07:54 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:07:58 INFO ========== Login Success ==========
-2026-11-17 19:07:58 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:07:58 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:07:58 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:09:48 INFO ========== Login Success ==========
-2026-11-17 19:09:48 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:09:49 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:09:49 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:09:52 INFO ========== Login Success ==========
-2026-11-17 19:09:52 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:09:53 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:09:53 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:09:57 INFO ========== Login Success ==========
-2026-11-17 19:09:57 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:09:58 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:09:58 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:13:29 INFO ========== Login Success ==========
-2026-11-17 19:13:29 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:13:30 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:13:30 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:13:33 INFO ========== Login Success ==========
-2026-11-17 19:13:33 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:13:39 INFO ========== Login Success ==========
-2026-11-17 19:13:39 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:13:40 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:13:40 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:14:12 INFO ========== Login Success ==========
-2026-11-17 19:14:12 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:14:13 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:14:13 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:14:16 INFO ========== Login Success ==========
-2026-11-17 19:14:16 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:14:17 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:14:17 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:14:21 INFO ========== Login Success ==========
-2026-11-17 19:14:21 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:14:22 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:14:22 ERROR Hover failed -> getByRole('button', { name: 'And me' }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me' })[22m
-
-2026-11-17 19:15:04 INFO ========== Login Success ==========
-2026-11-17 19:15:04 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:15:08 INFO ========== Login Success ==========
-2026-11-17 19:15:08 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:15:15 INFO ========== Login Success ==========
-2026-11-17 19:15:15 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:16:08 INFO ========== Login Success ==========
-2026-11-17 19:16:08 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:16:13 INFO ========== Login Success ==========
-2026-11-17 19:16:13 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:16:19 INFO ========== Login Success ==========
-2026-11-17 19:16:19 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:20:33 INFO ========== Login Success ==========
-2026-11-17 19:20:33 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:20:40 INFO ========== Login Success ==========
-2026-11-17 19:20:40 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:20:49 INFO ========== Login Success ==========
-2026-11-17 19:20:49 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:21:46 INFO ========== Login Success ==========
-2026-11-17 19:21:46 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:21:50 ERROR Hover failed -> getByRole('button', { name: 'Hover me', exact: true }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me', exact: true })[22m
-
-2026-11-17 19:21:50 ERROR Hover failed -> getByRole('button', { name: 'And me', exact: true }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me', exact: true })[22m
-
-2026-11-17 19:21:54 INFO ========== Login Success ==========
-2026-11-17 19:21:54 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:22:02 INFO ========== Login Success ==========
-2026-11-17 19:22:02 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:23:47 INFO ========== Login Success ==========
-2026-11-17 19:23:47 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:23:54 ERROR Hover failed -> getByRole('button', { name: 'Hover me', exact: true }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me', exact: true })[22m
-
-2026-11-17 19:23:54 ERROR Hover failed -> getByRole('button', { name: 'And me', exact: true }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me', exact: true })[22m
-
-2026-11-17 19:23:57 INFO ========== Login Success ==========
-2026-11-17 19:23:57 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:24:08 INFO ========== Login Success ==========
-2026-11-17 19:24:08 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:24:15 ERROR Hover failed -> getByRole('button', { name: 'And me', exact: true }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me', exact: true })[22m
-[2m    - locator resolved to <button data-state="closed" data-testid="tooltip-trigger-2" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2">And me</button>[22m
-[2m  - attempting hover action[22m
-[2m    - waiting for element to be visible and stable[22m
-
-2026-11-17 19:25:20 INFO ========== Login Success ==========
-2026-11-17 19:25:20 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:25:27 INFO ========== Login Success ==========
-2026-11-17 19:25:27 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:25:35 INFO ========== Login Success ==========
-2026-11-17 19:25:35 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:28:15 INFO ========== Login Success ==========
-2026-11-17 19:28:15 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:28:22 INFO ========== Login Success ==========
-2026-11-17 19:28:22 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:28:30 INFO ========== Login Success ==========
-2026-11-17 19:28:30 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:28:46 INFO ========== Login Success ==========
-2026-11-17 19:28:46 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:28:53 INFO ========== Login Success ==========
-2026-11-17 19:28:53 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:29:01 INFO ========== Login Success ==========
-2026-11-17 19:29:01 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:29:05 ERROR Hover failed -> getByRole('button', { name: 'And me', exact: true }). Error: locator.hover: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'And me', exact: true })[22m
-
-2026-11-17 19:29:34 ERROR Fill failed -> getByPlaceholder('you@example.com'). Error: locator.fill: Error: strict mode violation: getByPlaceholder('you@example.com') resolved to 2 elements:
-    1) <input value="" id="email" required="" type="email" placeholder="you@example.com" data-testid="login-email-input" class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"/> aka getByTestId('app-main-content').getByTestId('login-email-input')
-    2) <input value="" id="email" required="" type="email" placeholder="you@example.com" data-testid="login-email-input" class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"/> aka getByTestId('login-email-input').nth(1)
-
-Call log:
-[2m  - waiting for getByPlaceholder('you@example.com')[22m
-
-2026-11-17 19:29:38 INFO ========== Login Success ==========
-2026-11-17 19:29:38 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:29:48 INFO ========== Login Success ==========
-2026-11-17 19:29:48 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:30:31 INFO ========== Login Success ==========
-2026-11-17 19:30:31 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:30:42 INFO ========== Login Success ==========
-2026-11-17 19:30:42 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:30:55 INFO ========== Login Success ==========
-2026-11-17 19:30:55 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:31:46 INFO ========== Login Success ==========
-2026-11-17 19:31:46 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:31:57 INFO ========== Login Success ==========
-2026-11-17 19:31:57 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:32:10 INFO ========== Login Success ==========
-2026-11-17 19:32:10 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:38:36 INFO ========== Login Success ==========
-2026-11-17 19:38:36 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:39:01 ERROR GetTextContent failed -> getByRole('tooltip'). Error: locator.textContent: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('tooltip')[22m
-
-2026-11-17 19:39:01 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:39:15 INFO ========== Login Success ==========
-2026-11-17 19:39:15 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:39:26 INFO ========== Login Success ==========
-2026-11-17 19:39:26 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:42:31 INFO ========== Login Success ==========
-2026-11-17 19:42:31 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:42:40 INFO ========== Login Success ==========
-2026-11-17 19:42:40 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:42:50 INFO ========== Login Success ==========
-2026-11-17 19:42:50 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:43:35 INFO ========== Login Success ==========
-2026-11-17 19:43:35 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:43:43 INFO ========== Login Success ==========
-2026-11-17 19:43:43 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:43:53 INFO ========== Login Success ==========
-2026-11-17 19:43:53 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:44:45 ERROR Fill failed -> getByPlaceholder('you@example.com'). Error: locator.fill: Error: strict mode violation: getByPlaceholder('you@example.com') resolved to 2 elements:
-    1) <input value="" id="email" required="" type="email" placeholder="you@example.com" data-testid="login-email-input" class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"/> aka getByTestId('app-main-content').getByTestId('login-email-input')
-    2) <input value="" id="email" required="" type="email" placeholder="you@example.com" data-testid="login-email-input" class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"/> aka getByTestId('login-email-input').nth(1)
-
-Call log:
-[2m  - waiting for getByPlaceholder('you@example.com')[22m
-
-2026-11-17 19:44:48 INFO ========== Login Success ==========
-2026-11-17 19:44:48 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:45:14 INFO ========== Login Success ==========
-2026-11-17 19:45:14 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:45:33 ERROR GetTextContent failed -> getByRole('tooltip'). Error: locator.textContent: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('tooltip')[22m
-
-2026-11-17 19:45:33 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:45:43 INFO ========== Login Success ==========
-2026-11-17 19:45:43 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:46:12 ERROR GetTextContent failed -> locator('div[data-state="delayed-open"]').getByText('This is another tooltip').nth(1). Error: locator.textContent: Test timeout of 30000ms exceeded.
-Call log:
-[2m  - waiting for locator('div[data-state="delayed-open"]').getByText('This is another tooltip').nth(1)[22m
-
-2026-11-17 19:46:15 INFO ========== Login Success ==========
-2026-11-17 19:46:15 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:46:20 ERROR GetTextContent failed -> getByRole('tooltip'). Error: locator.textContent: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('tooltip')[22m
-
-2026-11-17 19:46:20 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:47:38 INFO ========== Login Success ==========
-2026-11-17 19:47:38 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:48:07 ERROR GetTextContent failed -> locator('div[data-state="delayed-open"]').getByText('This is another tooltip').nth(1). Error: locator.textContent: Test timeout of 30000ms exceeded.
-Call log:
-[2m  - waiting for locator('div[data-state="delayed-open"]').getByText('This is another tooltip').nth(1)[22m
-
-2026-11-17 19:48:11 INFO ========== Login Success ==========
-2026-11-17 19:48:11 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:48:40 ERROR GetTextContent failed -> locator('div[data-state="delayed-open"]').getByText('This is another tooltip').nth(1). Error: locator.textContent: Test timeout of 30000ms exceeded.
-Call log:
-[2m  - waiting for locator('div[data-state="delayed-open"]').getByText('This is another tooltip').nth(1)[22m
-
-2026-11-17 19:48:45 INFO ========== Login Success ==========
-2026-11-17 19:48:45 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:49:12 ERROR GetTextContent failed -> locator('div[data-state="delayed-open"]').getByText('This is another tooltip').nth(1). Error: locator.textContent: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for locator('div[data-state="delayed-open"]').getByText('This is another tooltip').nth(1)[22m
-
-2026-11-17 19:49:50 INFO ========== Login Success ==========
-2026-11-17 19:49:50 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:50:01 ERROR GetTextContent failed -> getByRole('tooltip'). Error: locator.textContent: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('tooltip')[22m
-
-2026-11-17 19:50:01 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 19:50:08 INFO ========== Login Success ==========
-2026-11-17 19:50:08 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:50:44 ERROR Fill failed -> getByPlaceholder('you@example.com'). Error: locator.fill: Error: strict mode violation: getByPlaceholder('you@example.com') resolved to 2 elements:
-    1) <input value="" id="email" required="" type="email" placeholder="you@example.com" data-testid="login-email-input" class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"/> aka getByTestId('app-main-content').getByTestId('login-email-input')
-    2) <input value="" id="email" required="" type="email" placeholder="you@example.com" data-testid="login-email-input" class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"/> aka getByTestId('login-email-input').nth(1)
-
-Call log:
-[2m  - waiting for getByPlaceholder('you@example.com')[22m
-
-2026-11-17 19:50:47 INFO ========== Login Success ==========
-2026-11-17 19:50:47 INFO ========== Login Fixture Completed ==========
-2026-11-17 19:51:02 INFO ========== Login Success ==========
-2026-11-17 19:51:02 INFO ========== Login Fixture Completed ==========
-2026-11-17 21:58:41 INFO ========== Login Success ==========
-2026-11-17 21:58:41 INFO ========== Login Fixture Completed ==========
-2026-11-17 21:59:05 ERROR GetTextContent failed -> getByRole('tooltip'). Error: locator.textContent: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('tooltip')[22m
-
-2026-11-17 21:59:17 INFO ========== Login Success ==========
-2026-11-17 21:59:17 INFO ========== Login Fixture Completed ==========
-2026-11-17 21:59:46 ERROR GetTextContent failed -> getByRole('tooltip'). Error: locator.textContent: Test timeout of 30000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('tooltip')[22m
-
-2026-11-17 21:59:46 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Test timeout of 30000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 21:59:50 INFO ========== Login Success ==========
-2026-11-17 21:59:50 INFO ========== Login Fixture Completed ==========
-2026-11-17 22:00:01 ERROR AssertHidden failed -> getByRole('tooltip'). Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeHidden[2m([22m[2m)[22m failed
-
-Locator:  getByRole('tooltip')
-Expected: hidden
-Received: visible
-Timeout:  5000ms
-
-Call log:
-[2m  - Expect "toBeHidden" getByRole('tooltip') with timeout 5000ms[22m
-[2m  - waiting for getByRole('tooltip')[22m
-[2m    14 × locator resolved to <span role="tooltip" id="radix-_r_6_">…</span>[22m
-[2m       - unexpected value "visible"[22m
-
-2026-11-17 22:00:06 INFO ========== Login Success ==========
-2026-11-17 22:00:06 INFO ========== Login Fixture Completed ==========
-2026-11-17 22:00:16 ERROR AssertHidden failed -> getByRole('tooltip'). Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeHidden[2m([22m[2m)[22m failed
-
-Locator:  getByRole('tooltip')
-Expected: hidden
-Received: visible
-Timeout:  5000ms
-
-Call log:
-[2m  - Expect "toBeHidden" getByRole('tooltip') with timeout 5000ms[22m
-[2m  - waiting for getByRole('tooltip')[22m
-[2m    14 × locator resolved to <span role="tooltip" id="radix-_r_6_">…</span>[22m
-[2m       - unexpected value "visible"[22m
-
-2026-11-17 22:01:14 INFO ========== Login Success ==========
-2026-11-17 22:01:14 INFO ========== Login Fixture Completed ==========
-2026-11-17 22:01:25 ERROR GetTextContent failed -> getByRole('tooltip'). Error: locator.textContent: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('tooltip')[22m
-
-2026-11-17 22:01:25 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 22:01:34 INFO ========== Login Success ==========
-2026-11-17 22:01:34 INFO ========== Login Fixture Completed ==========
-2026-11-17 22:01:41 ERROR AssertEqual failed -> actual: "This is another tooltip", expected: undefined. Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
-
-Expected: [32mundefined[39m
-Received: [31m"This is another tooltip"[39m
-2026-11-17 22:01:45 INFO ========== Login Success ==========
-2026-11-17 22:01:45 INFO ========== Login Fixture Completed ==========
-2026-11-17 22:02:02 ERROR GetTextContent failed -> getByRole('tooltip'). Error: locator.textContent: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('tooltip')[22m
-
-2026-11-17 22:02:02 ERROR Hover failed -> getByRole('button', { name: 'Hover me' }). Error: locator.hover: Target page, context or browser has been closed
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Hover me' })[22m
-
-2026-11-17 22:03:20 ERROR Fill failed -> getByPlaceholder('you@example.com'). Error: locator.fill: Error: strict mode violation: getByPlaceholder('you@example.com') resolved to 2 elements:
-    1) <input value="" id="email" required="" type="email" placeholder="you@example.com" data-testid="login-email-input" class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"/> aka getByTestId('app-main-content').getByTestId('login-email-input')
-    2) <input value="" id="email" required="" type="email" placeholder="you@example.com" data-testid="login-email-input" class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm"/> aka getByTestId('login-email-input').nth(1)
-
-Call log:
-[2m  - waiting for getByPlaceholder('you@example.com')[22m
-
-2026-11-17 22:03:24 INFO ========== Login Success ==========
-2026-11-17 22:03:24 INFO ========== Login Fixture Completed ==========
-2026-11-17 22:05:56 INFO ========== Login Success ==========
-2026-11-17 22:05:56 INFO ========== Login Fixture Completed ==========
-2026-11-17 22:05:58 INFO -----hover me button-----
-2026-11-17 22:06:00 INFO -----click 0 0-----
-2026-11-17 22:06:01 INFO -----hover and me button-----
-2026-11-17 22:34:20 INFO ========== Login Success ==========
-2026-11-17 22:34:20 INFO ========== Login Fixture Completed ==========
-2026-11-17 22:34:21 ERROR SetInputFiles failed -> getByLabel('Choose a file'). Error: ENOENT: no such file or directory, stat 'C:\Tools\project\playwright-js-demo\playwright-js-demo	est-fileabc.txt'
-2026-11-17 22:35:24 INFO ========== Login Success ==========
-2026-11-17 22:35:24 INFO ========== Login Fixture Completed ==========
-2026-11-17 22:35:25 ERROR SetInputFiles failed -> getByLabel('Choose a file'). Error: ENOENT: no such file or directory, stat 'C:\Tools\project\playwright-js-demo\playwright-js-demo\test-file\abc.txt'
-2026-11-17 22:38:47 INFO ========== Login Success ==========
-2026-11-17 22:38:47 INFO ========== Login Fixture Completed ==========
-2026-11-17 23:24:35 INFO ========== Login Success ==========
-2026-11-17 23:24:35 INFO ========== Login Fixture Completed ==========
-2026-11-17 23:27:47 INFO ========== Login Success ==========
-2026-11-17 23:27:47 INFO ========== Login Fixture Completed ==========
-2026-11-17 23:28:15 INFO ========== Login Success ==========
-2026-11-17 23:28:15 INFO ========== Login Fixture Completed ==========
-2026-11-17 23:30:38 INFO ========== Login Success ==========
-2026-11-17 23:30:38 INFO ========== Login Fixture Completed ==========
-2026-11-17 23:30:40 ERROR AssertEqual failed -> actual: "cursos-blackhole.png", expected: "Start Practicing". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
-
-Expected: [32m"[7mStart Practici[27mng"[39m
-Received: [31m"[7mcursos-blackhole.p[27mng"[39m
-2026-11-17 23:32:40 INFO ========== Login Success ==========
-2026-11-17 23:32:40 INFO ========== Login Fixture Completed ==========
-2026-11-17 23:32:48 ERROR WaitForDownload failed. Error: page.waitForEvent: Test ended.
-=========================== logs ===========================
-waiting for event "download"
-============================================================
-2026-11-17 23:32:48 ERROR Click failed -> getByRole('button', { name: 'Download' }). Error: locator.click: Test ended.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Download' })[22m
-
-2026-11-17 23:32:54 INFO ========== Login Success ==========
-2026-11-17 23:32:54 INFO ========== Login Fixture Completed ==========
-2026-11-17 23:32:56 ERROR AssertEqual failed -> actual: "cursos-blackhole.png", expected: "Start Practicing". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
-
-Expected: [32m"[7mStart Practici[27mng"[39m
-Received: [31m"[7mcursos-blackhole.p[27mng"[39m
-2026-11-17 23:36:34 INFO ========== Login Success ==========
-2026-11-17 23:36:34 INFO ========== Login Fixture Completed ==========
-2026-11-17 23:38:15 INFO ========== Login Success ==========
-2026-11-17 23:38:15 INFO ========== Login Fixture Completed ==========
-2026-11-17 23:38:44 ERROR GetInnerText failed -> getByTestId('file-name'). Error: locator.innerText: Test timeout of 30000ms exceeded.
-Call log:
-[2m  - waiting for getByTestId('file-name')[22m
-
-2026-11-17 23:40:12 INFO ========== Login Success ==========
-2026-11-17 23:40:12 INFO ========== Login Fixture Completed ==========
-2026-11-17 23:40:27 INFO ========== Login Success ==========
-2026-11-17 23:40:27 INFO ========== Login Fixture Completed ==========
+[2m    - done scrolling[22m
+[2m    - performing click action[22m
+
+2026-11-18 12:36:16 INFO This is an alert dialog
+2026-11-18 12:36:16 INFO Do you want to continue?
+2026-11-18 12:36:16 INFO What is your name?
+2026-11-18 12:36:16 INFO Delete report.pdf? This cannot be undone.
+2026-11-18 12:36:17 INFO Delete your account?
+2026-11-18 12:36:17 INFO Type DELETE to confirm.
