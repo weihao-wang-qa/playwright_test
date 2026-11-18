@@ -81,3 +81,18 @@ Call log:
 2026-11-18 12:36:16 INFO Delete report.pdf? This cannot be undone.
 2026-11-18 12:36:17 INFO Delete your account?
 2026-11-18 12:36:17 INFO Type DELETE to confirm.
+2026-11-18 15:15:41 INFO Selected country: Germany
+2026-11-18 15:31:25 INFO Selected country: Germany
+2026-11-18 15:31:25 INFO Selected languages: Spanish
+2026-11-18 15:31:25 INFO Selected size: Large
+2026-11-18 16:15:34 ERROR AssertVisible failed -> getByTitle('Sign in · Acme ID'). Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+Locator: getByTitle('Sign in · Acme ID')
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+[2m  - Expect "toBeVisible" getByTitle('Sign in · Acme ID') with timeout 5000ms[22m
+[2m  - waiting for getByTitle('Sign in · Acme ID')[22m
+

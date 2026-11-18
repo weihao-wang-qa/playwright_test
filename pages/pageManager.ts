@@ -10,6 +10,8 @@ import { Tooltips } from "../pages/tooltipsPage";
 import { FIleUpload } from "../pages/fileUpload";
 import { FileDownload } from "../pages/downloadFilePage";
 import { Dialog } from "../pages/dialogPage";
+import { Dropdown } from "../pages/selectedPage";
+import { NewPage } from "../pages/newPage";
 
 export class PageManager {
   private _textFields?: TextFields;
@@ -22,8 +24,26 @@ export class PageManager {
   private _fIleUpload?: FIleUpload;
   private _fileDownload?: FileDownload;
   private _dialog?: Dialog;
+  private _dropdown?: Dropdown;
+  private _newPage?: NewPage;
 
   constructor(private page: Page) {}
+
+  get newPage(): NewPage {
+    if (!this._newPage) {
+      this._newPage = new NewPage(this.page);
+    }
+
+    return this._newPage;
+  }
+
+  get dropdown(): Dropdown {
+    if (!this._dropdown) {
+      this._dropdown = new Dropdown(this.page);
+    }
+
+    return this._dropdown;
+  }
 
   get dialog(): Dialog {
     if (!this._dialog) {
