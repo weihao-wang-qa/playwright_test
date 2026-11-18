@@ -1,103 +1,69 @@
-2026-11-18 11:22:00 INFO This is an alert dialog
-2026-11-18 11:27:20 INFO This is an alert dialog
-2026-11-18 11:27:21 INFO Do you want to continue?
-2026-11-18 11:28:55 INFO This is an alert dialog
-2026-11-18 11:28:55 INFO Do you want to continue?
-2026-11-18 11:34:32 INFO This is an alert dialog
-2026-11-18 11:34:32 INFO Do you want to continue?
-2026-11-18 11:40:57 INFO This is an alert dialog
-2026-11-18 11:40:58 INFO Do you want to continue?
-2026-11-18 11:41:47 INFO This is an alert dialog
-2026-11-18 11:41:47 INFO Do you want to continue?
-2026-11-18 11:41:47 ERROR AssertEqual failed -> actual: "Confirm accepted", expected: "Hello, testMsg". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+2026-11-19 00:00:07 INFO Selected country: Germany
+2026-11-19 00:00:07 INFO Selected languages: Spanish
+2026-11-19 00:00:07 INFO Selected size: Large
+2026-11-19 00:00:20 INFO ========== Login Success ==========
+2026-11-19 00:00:20 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:00:35 INFO ========== Login Success ==========
+2026-11-19 00:00:35 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:00:36 INFO ========== Login Success ==========
+2026-11-19 00:00:36 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:00:40 ERROR AssertVisible failed -> getByText('Welcome to UPEX DOJO'). Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
 
-Expected: [32m"Hello, testMsg"[39m
-Received: [31m"Confirm accepted"[39m
-2026-11-18 11:41:47 INFO Do you want to continue?
-2026-11-18 11:43:23 INFO This is an alert dialog
-2026-11-18 11:43:23 INFO Do you want to continue?
-2026-11-18 11:43:23 ERROR AssertEqual failed -> actual: "Confirm accepted", expected: "Hello, testMsg". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
-
-Expected: [32m"Hello, testMsg"[39m
-Received: [31m"Confirm accepted"[39m
-2026-11-18 11:43:23 INFO Do you want to continue?
-2026-11-18 11:44:36 INFO This is an alert dialog
-2026-11-18 11:44:36 INFO Do you want to continue?
-2026-11-18 11:44:36 ERROR AssertEqual failed -> actual: "Hello, testMag", expected: "Hello, testMsg". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
-
-Expected: [32m"Hello, testM[7ms[27mg"[39m
-Received: [31m"Hello, testM[7ma[27mg"[39m
-2026-11-18 11:44:36 INFO What is your name?
-2026-11-18 11:44:56 INFO This is an alert dialog
-2026-11-18 11:44:56 INFO Do you want to continue?
-2026-11-18 11:44:56 INFO What is your name?
-2026-11-18 12:01:40 INFO This is an alert dialog
-2026-11-18 12:01:40 INFO Do you want to continue?
-2026-11-18 12:01:40 INFO What is your name?
-2026-11-18 12:01:40 ERROR GetInnerText failed -> getByRole('status'). Error: locator.innerText: Error: strict mode violation: getByRole('status') resolved to 2 elements:
-    1) <p role="status" class="result" data-testid="dialog-result">Hello, testMsg</p> aka getByTestId('dialog-result')
-    2) <p role="status" class="result">report.pdf deleted</p> aka getByText('report.pdf deleted')
-
-Call log:
-[2m  - waiting for getByRole('status')[22m
-
-2026-11-18 12:03:04 INFO This is an alert dialog
-2026-11-18 12:03:04 INFO Do you want to continue?
-2026-11-18 12:03:04 INFO What is your name?
-2026-11-18 12:03:05 INFO Delete report.pdf? This cannot be undone.
-2026-11-18 12:25:30 INFO This is an alert dialog
-2026-11-18 12:25:30 INFO Do you want to continue?
-2026-11-18 12:25:31 INFO What is your name?
-2026-11-18 12:25:31 INFO Delete report.pdf? This cannot be undone.
-2026-11-18 12:26:13 ERROR Click failed -> getByRole('button', { name: 'Delete account' }). Error: locator.click: Test timeout of 30000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Delete account' })[22m
-[2m    - locator resolved to <button type="button" class="danger">Delete account</button>[22m
-[2m  - attempting click action[22m
-[2m    - waiting for element to be visible, enabled and stable[22m
-[2m    - element is visible, enabled and stable[22m
-[2m    - scrolling into view if needed[22m
-[2m    - done scrolling[22m
-[2m    - performing click action[22m
-
-2026-11-18 12:27:23 INFO This is an alert dialog
-2026-11-18 12:27:23 INFO Do you want to continue?
-2026-11-18 12:27:23 INFO What is your name?
-2026-11-18 12:27:23 INFO Delete report.pdf? This cannot be undone.
-2026-11-18 12:28:07 ERROR Click failed -> getByRole('button', { name: 'Delete account' }). Error: locator.click: Test timeout of 30000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('button', { name: 'Delete account' })[22m
-[2m    - locator resolved to <button type="button" class="danger">Delete account</button>[22m
-[2m  - attempting click action[22m
-[2m    - waiting for element to be visible, enabled and stable[22m
-[2m    - element is visible, enabled and stable[22m
-[2m    - scrolling into view if needed[22m
-[2m    - done scrolling[22m
-[2m    - performing click action[22m
-
-2026-11-18 12:36:16 INFO This is an alert dialog
-2026-11-18 12:36:16 INFO Do you want to continue?
-2026-11-18 12:36:16 INFO What is your name?
-2026-11-18 12:36:16 INFO Delete report.pdf? This cannot be undone.
-2026-11-18 12:36:17 INFO Delete your account?
-2026-11-18 12:36:17 INFO Type DELETE to confirm.
-2026-11-18 15:15:41 INFO Selected country: Germany
-2026-11-18 15:31:25 INFO Selected country: Germany
-2026-11-18 15:31:25 INFO Selected languages: Spanish
-2026-11-18 15:31:25 INFO Selected size: Large
-2026-11-18 16:15:34 ERROR AssertVisible failed -> getByTitle('Sign in · Acme ID'). Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
-
-Locator: getByTitle('Sign in · Acme ID')
+Locator: getByText('Welcome to UPEX DOJO')
 Expected: visible
 Timeout: 5000ms
 Error: element(s) not found
 
 Call log:
-[2m  - Expect "toBeVisible" getByTitle('Sign in · Acme ID') with timeout 5000ms[22m
-[2m  - waiting for getByTitle('Sign in · Acme ID')[22m
+[2m  - Expect "toBeVisible" getByText('Welcome to UPEX DOJO') with timeout 5000ms[22m
+[2m  - waiting for getByText('Welcome to UPEX DOJO')[22m
 
-2026-11-18 16:46:35 ERROR AssertEqual failed -> actual: "Subscribed abc@gmail.con to the weekly digest", expected: "Subscribed abc@gmail.com to the weekly digest". Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoEqual[2m([22m[32mexpected[39m[2m) // deep equality[22m
+2026-11-19 00:01:05 ERROR Click failed -> getByText('Tables'). Error: locator.click: Test timeout of 30000ms exceeded.
+Call log:
+[2m  - waiting for getByText('Tables')[22m
+[2m    - locator resolved to <div data-testid="component-card-title" class="tracking-tight text-xl font-bold">Tables</div>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is not stable[22m
+[2m  - retrying click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m  - element was detached from the DOM, retrying[22m
 
-Expected: [32m"Subscribed abc@gmail.co[7mm[27m to the weekly digest"[39m
-Received: [31m"Subscribed abc@gmail.co[7mn[27m to the weekly digest"[39m
-2026-11-18 23:06:42 INFO [object Object]
+2026-11-19 00:01:18 INFO ========== Login Success ==========
+2026-11-19 00:01:18 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:01:40 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
+Call log:
+[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
+
+2026-11-19 00:01:49 INFO ========== Login Success ==========
+2026-11-19 00:01:49 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:02:07 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
+Call log:
+[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
+
+2026-11-19 00:02:21 INFO ========== Login Success ==========
+2026-11-19 00:02:21 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:02:36 INFO ========== Login Success ==========
+2026-11-19 00:02:36 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:02:47 ERROR ScrollIntoView failed -> locator('table tbody').locator('tr').filter({ hasText: 'INV002' }). Error: locator.scrollIntoViewIfNeeded: Test ended.
+Call log:
+[2m  - waiting for locator('table tbody').locator('tr').filter({ hasText: 'INV002' })[22m
+
+2026-11-19 00:16:02 INFO ========== Login Success ==========
+2026-11-19 00:16:02 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:16:16 INFO ========== Login Success ==========
+2026-11-19 00:16:16 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:16:50 ERROR GetInnerText failed -> getByTestId('file-name'). Error: locator.innerText: Test timeout of 30000ms exceeded.
+Call log:
+[2m  - waiting for getByTestId('file-name')[22m
+
+2026-11-19 00:22:35 INFO ========== Login Success ==========
+2026-11-19 00:22:35 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:22:52 INFO ========== Login Success ==========
+2026-11-19 00:22:52 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:26:24 INFO ========== Login Success ==========
+2026-11-19 00:26:24 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:26:41 INFO ========== Login Success ==========
+2026-11-19 00:26:41 INFO ========== Login Fixture Completed ==========
+2026-11-19 00:26:57 INFO ========== Login Success ==========
+2026-11-19 00:26:57 INFO ========== Login Fixture Completed ==========

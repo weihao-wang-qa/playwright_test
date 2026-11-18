@@ -16,12 +16,12 @@ export class TablePage extends BasePage {
     await this.waitForTimeout(200);
     const rows = this.tableBody.locator("tr");
     const count = await rows.count();
-    this.assertEqual(count, expectedCount);
+    await this.assertEqual(count, expectedCount);
     for (let i = 0; i < count; i++) {
       const row = rows.nth(i);
       const column = row.locator("td").nth(1);
       const invoiceValue = await this.getInnerText(column);
-      this.assertEqual(invoiceValue, invoice);
+      await this.assertEqual(invoiceValue, invoice);
     }
   }
 
@@ -32,7 +32,7 @@ export class TablePage extends BasePage {
       const targetRow = this.filterByText(rows, invoice);
       await this.scrollIntoViewIfNeeded(targetRow);
       const checkbox = targetRow.getByRole("checkbox");
-      this.click(checkbox);
+      await this.click(checkbox);
       await this.waitForTimeout(300);
       const selectRowsValue = await this.getInnerText(this.selectRows);
       console.log(selectRowsValue);
@@ -42,7 +42,7 @@ export class TablePage extends BasePage {
       } else {
         expectedValue = expectedValue + `, ${invoice}`;
       }
-      this.assertEqual(selectRowsValue, expectedValue);
+      await this.assertEqual(selectRowsValue, expectedValue);
     }
   }
 }

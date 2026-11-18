@@ -51,6 +51,6 @@ export class NewPage extends BasePage {
     await newpage.getByRole("button", { name: "Allow" }).click();
     const actualStatus = await this.getInnerText(this.status);
     const expected = "Signed in as abc@gmail.com";
-    this.assertEqual(actualStatus, expected);
+    await this.assertEqual(actualStatus, expected);
   }
 }

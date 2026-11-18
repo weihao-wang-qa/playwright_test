@@ -40,7 +40,7 @@ export class Sliders extends BasePage {
     await this.asserttoBeVisible(this.singleCurrentValue);
     const currentValue = await this.getInnerText(this.singleCurrentValue);
     const expectedValue = `Current value: ${value}`;
-    this.assertEqual(currentValue, expectedValue);
+    await this.assertEqual(currentValue, expectedValue);
   }
 
   async testRangeValueSliders(

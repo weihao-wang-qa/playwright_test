@@ -56,9 +56,18 @@ export class NavigatePage extends BasePage {
   }
 
   async gotoFileDownload() {
-    const fileDownloads = this.getByText("File Downloads");
-    await this.asserttoBeVisible(fileDownloads);
-    await fileDownloads.scrollIntoViewIfNeeded();
-    await this.click(fileDownloads);
+    //const fileDownloads = this.filterByText(
+    //this.getByTestId("component-card-link"),
+    //"File Downloads",
+    //);
+    const fileDownloads = this.getByCss(
+      'a[href="/components/interaction/file-downloads"]',
+    );
+    console.log(await this.getAttribute(fileDownloads, "href"));
+
+    await Promise.all([
+      this.waitForURL("**/components/interaction/file-downloads"),
+      this.click(fileDownloads),
+    ]);
   }
 }

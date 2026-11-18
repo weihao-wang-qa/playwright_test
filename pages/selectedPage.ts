@@ -29,7 +29,7 @@ export class Dropdown extends BasePage {
     const selectedCountry = await this.getInnerText(this.result1);
     logger.info(selectedCountry);
     const expected1 = "Selected country: Germany";
-    this.assertEqual(selectedCountry, expected1);
+    await this.assertEqual(selectedCountry, expected1);
   }
 
   async selectLanguage() {
@@ -37,7 +37,7 @@ export class Dropdown extends BasePage {
     const selectedLanguage = await this.getInnerText(this.result2);
     logger.info(selectedLanguage);
     const expected1 = "Selected languages: Spanish";
-    this.assertEqual(selectedLanguage, expected1);
+    await this.assertEqual(selectedLanguage, expected1);
   }
 
   async selectSize() {
@@ -47,6 +47,6 @@ export class Dropdown extends BasePage {
     const selectedSize = await this.getInnerText(this.result3);
     logger.info(selectedSize);
     const expected1 = "Selected size: Large";
-    this.assertEqual(selectedSize, expected1);
+    await this.assertEqual(selectedSize, expected1);
   }
 }

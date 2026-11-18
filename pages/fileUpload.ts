@@ -16,6 +16,6 @@ export class FIleUpload extends BasePage {
     await this.setInputFile(this.fileInputLocator, this.filePath);
     await this.click(this.uploadButton);
     const successMsg = await this.getInnerText(this.uploadSuccess);
-    this.assertEqual(successMsg, msg);
+    await this.assertEqual(successMsg, msg);
   }
 }

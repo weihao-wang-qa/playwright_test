@@ -25,7 +25,7 @@ export class Iframe extends BasePage {
     await this.iFrameOfName.getByLabel("Name").fill("hell");
     await this.iFrameOfName.getByRole("button", { name: "Submit" }).click();
     const submitName = await this.iFrameOfName.getByRole("status").innerText();
-    this.assertEqual(submitName, "Hello, hell");
+    await this.assertEqual(submitName, "Hello, hell");
   }
 
   async gotoIfameLetter() {
@@ -41,7 +41,7 @@ export class Iframe extends BasePage {
     const submitName = await this.iFrameOfLetter
       .getByRole("status")
       .innerText();
-    this.assertEqual(
+    await this.assertEqual(
       submitName,
       "Subscribed abc@gmail.com to the weekly digest",
     );

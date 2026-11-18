@@ -17,20 +17,20 @@ export class Tooltips extends BasePage {
     await this.waitForTimeout(2000);
     logger.info("-----hover me button-----");
     console.log(await this.hoverMeButton.count());
-    this.hover(this.hoverMeButton);
+    await this.hover(this.hoverMeButton);
     await this.waitForTimeout(2000);
     const tooltipText = await this.getTextContent(this.tooltip);
-    this.asserttoBeVisible(this.tooltip);
-    this.assertEqual(tooltipText, toolText1);
+    await this.asserttoBeVisible(this.tooltip);
+    await this.assertEqual(tooltipText, toolText1);
     logger.info("-----click 0 0-----");
-    this.mouseMove(0, 0);
-    this.mouseClick(0, 0);
+    await this.mouseMove(0, 0);
+    await this.mouseClick(0, 0);
     await this.waitForTimeout(1000);
     await this.asserttoBeHidden(this.tooltip);
     logger.info("-----hover and me button-----");
-    this.hover(this.andMeButton);
+    await this.hover(this.andMeButton);
     await this.waitForTimeout(1000);
     const tooltipText2 = await this.getTextContent(this.tooltip);
-    this.assertEqual(tooltipText2, toolText2);
+    await this.assertEqual(tooltipText2, toolText2);
   }
 }

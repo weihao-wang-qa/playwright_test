@@ -32,7 +32,7 @@ export class Dialog extends BasePage {
       this.click(this.alertButton),
     );
     const statusMsg = await this.getInnerText(this.status1);
-    this.assertEqual(statusMsg, "Alert was displayed");
+    await this.assertEqual(statusMsg, "Alert was displayed");
     logger.info(dialogMsg);
   }
 
@@ -41,7 +41,7 @@ export class Dialog extends BasePage {
       this.click(this.confirmButton),
     );
     const statusMsg2 = await this.getInnerText(this.status1);
-    this.assertEqual(statusMsg2, "Confirm dismissed");
+    await this.assertEqual(statusMsg2, "Confirm dismissed");
     logger.info(dialogDismissMsg);
   }
 
@@ -51,7 +51,7 @@ export class Dialog extends BasePage {
       "testMsg",
     );
     const statusMsg2 = await this.getInnerText(this.status1);
-    this.assertEqual(statusMsg2, "Hello, testMsg");
+    await this.assertEqual(statusMsg2, "Hello, testMsg");
     logger.info(dialogSendMsg);
   }
 
@@ -62,7 +62,7 @@ export class Dialog extends BasePage {
     );
     await this.asserttoBeHidden(this.reportDeleteButton);
     const statusMsg = await this.getInnerText(this.status2);
-    this.assertEqual(statusMsg, "report.pdf deleted");
+    await this.assertEqual(statusMsg, "report.pdf deleted");
     logger.info(dialogMsg4);
   }
 
@@ -73,7 +73,7 @@ export class Dialog extends BasePage {
       "DELETE",
     );
     const statusMsg = await this.getInnerText(this.status3);
-    this.assertEqual(statusMsg, "Account deleted");
+    await this.assertEqual(statusMsg, "Account deleted");
     logger.info(dialogMsg6);
     logger.info(dialogMsg7);
   }
@@ -98,6 +98,8 @@ export class Dialog extends BasePage {
     const secondMessage = secondDialog.message();
 
     await secondDialog.accept(text);
+
+    await triggerPromise;
 
     return [firstMessage, secondMessage];
   }
