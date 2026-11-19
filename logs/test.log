@@ -111,3 +111,22 @@ Call log:
 2026-11-19 21:49:26 INFO [object Object]
 2026-11-19 21:56:06 INFO token 获取成功
 2026-11-19 21:56:07 INFO [object Object]
+2026-11-19 22:06:54 INFO ========== Login Success ==========
+2026-11-19 22:06:54 INFO ========== Login Fixture Completed ==========
+2026-11-19 22:07:07 INFO token 获取成功
+2026-11-19 22:07:07 INFO [object Object]
+2026-11-19 22:24:45 INFO token 获取成功
+2026-11-19 22:25:11 INFO token 获取成功
+2026-11-19 22:25:11 INFO [object Object]
+2026-11-19 22:25:57 INFO token 获取成功
+2026-11-19 22:25:57 INFO [object Object]
+2026-11-19 22:31:48 INFO token 获取成功
+2026-11-19 22:31:48 INFO [object Object]
+2026-11-19 22:31:49 INFO [object Object]
+2026-11-19 22:32:38 INFO token 获取成功
+2026-11-19 22:33:42 INFO token 获取成功
+2026-11-19 22:33:43 INFO [object Object]
+2026-11-19 22:33:43 INFO [object Object]
+2026-11-19 22:33:48 INFO -----hover me button-----
+2026-11-19 22:33:50 INFO -----click 0 0-----
+2026-11-19 22:33:51 INFO -----hover and me button-----
