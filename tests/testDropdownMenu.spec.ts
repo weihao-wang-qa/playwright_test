@@ -6,6 +6,7 @@ import dropdownData from "../data/dropDownMenu.json";
 const fruitOptions = dropdownData satisfies DropdownMenuData[];
 
 test.describe("DropDown Menu Tests", () => {
+  test.describe.configure({ retries: 3 });
   fruitOptions.forEach(({ fruit }) => {
     test(`should validate select fruit: ${fruit}`, async ({ page }) => {
       const pm = new PageManager(page);

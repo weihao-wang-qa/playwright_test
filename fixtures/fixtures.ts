@@ -15,11 +15,16 @@ type ApiOptions = {
 };
 const apiUsers = apiUsersData as ApiUsers;
 
-type Fixtures = {
+export type Fixtures = {
   loggedInConduit: APIRequestContext;
 };
+
+export type TestOptions = {
+  ApiBaseUrl: string;
+  ApiUrl: string;
+};
 // 扩展 Playwright 原生 Fixture
-export const test = base.extend<Fixtures & ApiOptions>({
+export const test = base.extend<Fixtures & ApiOptions & TestOptions>({
   /*
    * 登录状态现在由 globalSetup 写入 .auth/user.json，并由 config.use.storageState
    * 自动恢复。因此 UI 用例直接使用 Playwright 原生的 { page } 即可。
@@ -42,8 +47,10 @@ export const test = base.extend<Fixtures & ApiOptions>({
     await use(page);
   },
   */
+  ApiBaseUrl: ["", { option: true }],
+  ApiUrl: ["", { option: true }],
   apiUserName: ["admin", { option: true }],
-  loggedInConduit: async ({ playwright, apiUserName }, use) => {
+  loggedInConduit: async ({ playwright, apiUserName, ApiUrl }, use) => {
     const loginApi = await playwright.request.newContext();
     try {
       const user = apiUsers[apiUserName];
@@ -53,15 +60,11 @@ export const test = base.extend<Fixtures & ApiOptions>({
         );
       }
       const apiManager = new ApiManager(loginApi);
-      const baseApiUrl = process.env.CONDUIT_API_URL;
-
-      if (!baseApiUrl) {
-        throw new Error(
-          "缺少CONDUIT_API_URL 或者 缺少CONDUIT_EMAIL 或 CONDUIT_PASSWORD，请检查 .env 文件。",
-        );
+      if (!ApiUrl) {
+        throw new Error("缺少ApiUrl");
       }
 
-      const url = process.env.CONDUIT_API_URL + "/api/users/login";
+      const url = `${ApiUrl}/api/users/login`;
       const token = await apiManager.loginConduit.loginConduitAndGetToken(
         url,
         user.email,

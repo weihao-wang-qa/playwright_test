@@ -94,3 +94,20 @@ Call log:
 2026-11-19 17:19:04 INFO validMessage is : Email valid: Yes
 2026-11-19 17:19:05 INFO inputEmailAfterClear is : 
 2026-11-19 17:19:05 INFO validMessage is : Email valid: No
+2026-11-19 18:17:31 INFO ========== Login Success ==========
+2026-11-19 18:17:31 INFO ========== Login Fixture Completed ==========
+2026-11-19 18:17:40 INFO token 获取成功
+2026-11-19 18:17:41 INFO [object Object]
+2026-11-19 18:22:27 INFO token 获取成功
+2026-11-19 18:22:28 INFO [object Object]
+2026-11-19 18:22:32 INFO -----hover me button-----
+2026-11-19 18:22:34 INFO -----click 0 0-----
+2026-11-19 18:22:35 INFO -----hover and me button-----
+2026-11-19 21:38:01 INFO ========== Login Success ==========
+2026-11-19 21:38:01 INFO ========== Login Fixture Completed ==========
+2026-11-19 21:38:09 INFO token 获取成功
+2026-11-19 21:38:09 INFO [object Object]
+2026-11-19 21:49:25 INFO token 获取成功
+2026-11-19 21:49:26 INFO [object Object]
+2026-11-19 21:56:06 INFO token 获取成功
+2026-11-19 21:56:07 INFO [object Object]
