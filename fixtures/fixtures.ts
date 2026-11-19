@@ -1,13 +1,25 @@
 import { test as base, APIRequestContext } from "@playwright/test";
 // import { LoginPage } from "../pages/loginPage";
 import { ApiManager } from "../apis/apiManager";
+import apiUsersData from "../.auth/apiUser.json";
 import logger from "../utils/logger";
 
-type UiFixtures = {
+type ApiUser = {
+  email: string;
+  password: string;
+};
+
+type ApiUsers = Record<string, ApiUser>;
+type ApiOptions = {
+  apiUserName: string;
+};
+const apiUsers = apiUsersData as ApiUsers;
+
+type Fixtures = {
   loggedInConduit: APIRequestContext;
 };
 // 扩展 Playwright 原生 Fixture
-export const test = base.extend<UiFixtures>({
+export const test = base.extend<Fixtures & ApiOptions>({
   /*
    * 登录状态现在由 globalSetup 写入 .auth/user.json，并由 config.use.storageState
    * 自动恢复。因此 UI 用例直接使用 Playwright 原生的 { page } 即可。
@@ -30,14 +42,20 @@ export const test = base.extend<UiFixtures>({
     await use(page);
   },
   */
-  loggedInConduit: async ({ playwright }, use) => {
+  apiUserName: ["admin", { option: true }],
+  loggedInConduit: async ({ playwright, apiUserName }, use) => {
     const loginApi = await playwright.request.newContext();
     try {
+      const user = apiUsers[apiUserName];
+      if (!user) {
+        throw new Error(
+          `apiUser.json 中不存在账号别名 "${apiUserName}"。可用账号：${Object.keys(apiUsers).join(", ")}`,
+        );
+      }
       const apiManager = new ApiManager(loginApi);
       const baseApiUrl = process.env.CONDUIT_API_URL;
-      const email = process.env.CONDUIT_EMAIL;
-      const password = process.env.CONDUIT_PASSWORD;
-      if (!baseApiUrl || !email || !password) {
+
+      if (!baseApiUrl) {
         throw new Error(
           "缺少CONDUIT_API_URL 或者 缺少CONDUIT_EMAIL 或 CONDUIT_PASSWORD，请检查 .env 文件。",
         );
@@ -46,10 +64,11 @@ export const test = base.extend<UiFixtures>({
       const url = process.env.CONDUIT_API_URL + "/api/users/login";
       const token = await apiManager.loginConduit.loginConduitAndGetToken(
         url,
-        email,
-        password,
+        user.email,
+        user.password,
       );
 
+      logger.info("token 获取成功");
       const api = await playwright.request.newContext({
         extraHTTPHeaders: {
           Authorization: `Token ${token}`,
