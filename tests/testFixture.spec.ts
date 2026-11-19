@@ -1,5 +1,6 @@
-import { test, expect } from "../fixtures/uiFixtures";
+import { test, expect } from "../fixtures/fixtures";
 
-test("login test", async ({ loggedInPage }) => {
-  await expect(loggedInPage.getByText("Welcome to UPEX DOJO")).toBeVisible();
+test("restores login state", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByText("Welcome to UPEX DOJO")).toBeVisible();
 });

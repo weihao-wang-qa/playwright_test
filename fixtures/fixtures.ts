@@ -1,14 +1,17 @@
-import { test as base, Page, APIRequestContext } from "@playwright/test";
-import { LoginPage } from "../pages/loginPage";
+import { test as base, APIRequestContext } from "@playwright/test";
+// import { LoginPage } from "../pages/loginPage";
 import { ApiManager } from "../apis/apiManager";
 import logger from "../utils/logger";
 
 type UiFixtures = {
-  loggedInPage: Page;
   loggedInConduit: APIRequestContext;
 };
 // 扩展 Playwright 原生 Fixture
 export const test = base.extend<UiFixtures>({
+  /*
+   * 登录状态现在由 globalSetup 写入 .auth/user.json，并由 config.use.storageState
+   * 自动恢复。因此 UI 用例直接使用 Playwright 原生的 { page } 即可。
+   * 保留以下旧 fixture 作为学习示例；如需恢复“每条用例单独登录”，取消注释即可。
   loggedInPage: async ({ page }, use) => {
     // 1. 实例化登录页面
     const loginPage = new LoginPage(page);
@@ -26,6 +29,7 @@ export const test = base.extend<UiFixtures>({
     // 3. 将登录后的 Page 提供给测试用例
     await use(page);
   },
+  */
   loggedInConduit: async ({ playwright }, use) => {
     const loginApi = await playwright.request.newContext();
     try {

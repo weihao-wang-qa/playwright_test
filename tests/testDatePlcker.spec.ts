@@ -1,4 +1,4 @@
-import { test } from "../fixtures/uiFixtures";
+import { test } from "../fixtures/fixtures";
 import { PageManager } from "../pages/pageManager";
 import type { SingleDatePicker, RangeDatePicker } from "../data/dataType";
 import singleDatePicker from "../data/singleDatePicker.json";
@@ -7,8 +7,8 @@ const singleDate = singleDatePicker satisfies SingleDatePicker[];
 
 test.describe("Date Picker Tests", () => {
   singleDate.forEach(({ dateNeedToSelect }) => {
-    test(`single date picker ${dateNeedToSelect}`, async ({ loggedInPage }) => {
-      const pm = new PageManager(loggedInPage);
+    test(`single date picker ${dateNeedToSelect}`, async ({ page }) => {
+      const pm = new PageManager(page);
       await test.step("Navigate to date picker page", async () => {
         await pm.navigatePage.gotoDatePicker();
       });
@@ -22,8 +22,8 @@ test.describe("Date Picker Tests", () => {
   });
 });
 
-test(`range date picker`, async ({ loggedInPage }) => {
-  const pm = new PageManager(loggedInPage);
+test(`range date picker`, async ({ page }) => {
+  const pm = new PageManager(page);
   await test.step("Navigate to Dropdown Menus", async () => {
     await pm.navigatePage.gotoDatePicker();
   });

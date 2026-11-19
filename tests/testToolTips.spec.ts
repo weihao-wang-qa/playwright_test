@@ -1,8 +1,8 @@
-import { test } from "../fixtures/uiFixtures";
+import { test } from "../fixtures/fixtures";
 import { PageManager } from "../pages/pageManager";
 
-test(`Tooltips CHeck`, async ({ loggedInPage }) => {
-  const pm = new PageManager(loggedInPage);
+test(`Tooltips CHeck`, async ({ page }) => {
+  const pm = new PageManager(page);
   await test.step("Navigate to Tooltips", async () => {
     await pm.navigatePage.gotoTooltips();
   });

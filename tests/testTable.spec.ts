@@ -1,4 +1,4 @@
-import { test } from "../fixtures/uiFixtures";
+import { test } from "../fixtures/fixtures";
 import { PageManager } from "../pages/pageManager";
 import type { TableSearch } from "../data/dataType";
 import tableSearch from "../data/tableSearch.json";
@@ -7,8 +7,8 @@ const tableSearchs = tableSearch satisfies TableSearch[];
 
 test.describe("Table Tests", () => {
   tableSearchs.forEach(({ invoice, expectedCount }) => {
-    test(`Test Tables Search ${invoice}`, async ({ loggedInPage }) => {
-      const pm = new PageManager(loggedInPage);
+    test(`Test Tables Search ${invoice}`, async ({ page }) => {
+      const pm = new PageManager(page);
       await test.step("Navigate to TextFields", async () => {
         await pm.navigatePage.gotoTables();
       });
@@ -20,8 +20,8 @@ test.describe("Table Tests", () => {
   });
 });
 
-test(`Test Tables CHeck`, async ({ loggedInPage }) => {
-  const pm = new PageManager(loggedInPage);
+test(`Test Tables CHeck`, async ({ page }) => {
+  const pm = new PageManager(page);
   await test.step("Navigate to TextFields", async () => {
     await pm.navigatePage.gotoTables();
   });

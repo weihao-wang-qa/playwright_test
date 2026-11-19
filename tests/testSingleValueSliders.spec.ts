@@ -1,4 +1,4 @@
-import { test } from "../fixtures/uiFixtures";
+import { test } from "../fixtures/fixtures";
 import { PageManager } from "../pages/pageManager";
 import type { SingleValueSliders } from "../data/dataType";
 import singleSliders from "../data/singleValueSliders.json";
@@ -8,9 +8,9 @@ const singleSlidersData = singleSliders satisfies SingleValueSliders[];
 test.describe("DropDown Menu Tests", () => {
   singleSlidersData.forEach(({ offectX, value }) => {
     test(`should validate single sliders: ${offectX}`, async ({
-      loggedInPage,
+      page,
     }) => {
-      const pm = new PageManager(loggedInPage);
+      const pm = new PageManager(page);
       await test.step("Navigate to Sliders", async () => {
         await pm.navigatePage.gotoSliders();
       });

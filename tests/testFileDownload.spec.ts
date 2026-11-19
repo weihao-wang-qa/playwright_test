@@ -1,8 +1,8 @@
-import { test } from "../fixtures/uiFixtures";
+import { test } from "../fixtures/fixtures";
 import { PageManager } from "../pages/pageManager";
 
-test(`DownloadFile CHeck`, async ({ loggedInPage }) => {
-  const pm = new PageManager(loggedInPage);
+test(`DownloadFile CHeck`, async ({ page }) => {
+  const pm = new PageManager(page);
   await test.step("Navigate to DownloadFile", async () => {
     await pm.navigatePage.gotoFileDownload();
   });

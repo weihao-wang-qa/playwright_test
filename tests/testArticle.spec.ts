@@ -1,4 +1,4 @@
-import { test } from "../fixtures/uiFixtures";
+import { test } from "../fixtures/fixtures";
 import { ApiManager } from "../apis/apiManager";
 
 test("test create Article", async ({ loggedInConduit }) => {
@@ -9,4 +9,6 @@ test("test create Article", async ({ loggedInConduit }) => {
   }
   const url = base_url + "/api/articles/";
   await am.articleApi.createArticle(url, "test3", "test3", "test4");
+
+  // page.waitForResponse可以获得响应，然后拿到里面的slugID，就是文章ID，可以用来删除文章
 });

@@ -6,68 +6,59 @@ export class NavigatePage extends BasePage {
     super(page);
   }
 
+  /**
+   * 每个测试都会获得新的空白页面；globalSetup 只恢复认证状态，不会复用它登录时的页面。
+   */
+  async gotoNavigationPage(targetPath?: string) {
+    await this.navigateTo("/");
+    if (!targetPath) {
+      await this.asserttoBeVisible(this.getByText("Text Fields"));
+      return;
+    }
+
+    const card = this.getByCss(`a[href="${targetPath}"]`);
+    await this.asserttoBeVisible(card);
+    await card.scrollIntoViewIfNeeded();
+
+    const navigation = this.waitForURL(`**${targetPath}`, { timeout: 3_000 });
+    await this.click(card);
+
+    try {
+      await navigation;
+    } catch {
+      await this.navigateTo(targetPath);
+    }
+  }
+
   async gotoTextFields() {
-    const textFields = this.getByText("Text Fields");
-    await this.asserttoBeVisible(textFields);
-    await textFields.scrollIntoViewIfNeeded();
-    await this.click(textFields);
+    await this.gotoNavigationPage("/components/input/text-fields");
   }
 
   async gotoDropdownMenu() {
-    const dropdownMenu = this.getByText("Dropdown Menus");
-    await this.asserttoBeVisible(dropdownMenu);
-    await dropdownMenu.scrollIntoViewIfNeeded();
-    await this.click(dropdownMenu);
+    await this.gotoNavigationPage("/components/input/dropdown-menus");
   }
 
   async gotoSliders() {
-    const sliders = this.getByText("Sliders");
-    await this.asserttoBeVisible(sliders);
-    await sliders.scrollIntoViewIfNeeded();
-    await this.click(sliders);
+    await this.gotoNavigationPage("/components/input/sliders");
   }
 
   async gotoDatePicker() {
-    const datePickers = this.getByText("Date Pickers");
-    await this.asserttoBeVisible(datePickers);
-    await datePickers.scrollIntoViewIfNeeded();
-    await this.click(datePickers);
+    await this.gotoNavigationPage("/components/input/date-pickers");
   }
 
   async gotoTables() {
-    const Tables = this.getByText("Tables");
-    await this.asserttoBeVisible(Tables);
-    await Tables.scrollIntoViewIfNeeded();
-    await this.click(Tables);
+    await this.gotoNavigationPage("/components/data/tables");
   }
 
   async gotoTooltips() {
-    const Tooltips = this.getByText("Tooltips");
-    await this.asserttoBeVisible(Tooltips);
-    await Tooltips.scrollIntoViewIfNeeded();
-    await this.click(Tooltips);
+    await this.gotoNavigationPage("/components/feedback/tooltips");
   }
 
   async gotoFileUpload() {
-    const fileUploads = this.getByText("File Uploads");
-    await this.asserttoBeVisible(fileUploads);
-    await fileUploads.scrollIntoViewIfNeeded();
-    await this.click(fileUploads);
+    await this.gotoNavigationPage("/components/input/file-uploads");
   }
 
   async gotoFileDownload() {
-    //const fileDownloads = this.filterByText(
-    //this.getByTestId("component-card-link"),
-    //"File Downloads",
-    //);
-    const fileDownloads = this.getByCss(
-      'a[href="/components/interaction/file-downloads"]',
-    );
-    console.log(await this.getAttribute(fileDownloads, "href"));
-
-    await Promise.all([
-      this.waitForURL("**/components/interaction/file-downloads"),
-      this.click(fileDownloads),
-    ]);
+    await this.gotoNavigationPage("/components/interaction/file-downloads");
   }
 }

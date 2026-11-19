@@ -41,6 +41,8 @@ export default defineConfig({
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
     baseURL: "https://dojo.upexgalaxy.com",
+    // globalSetup 保存的 cookie / localStorage 会在每个测试的新 context 中恢复。
+    storageState: ".auth/user.json",
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: "on-first-retry",
@@ -48,6 +50,7 @@ export default defineConfig({
     video: "on",
   },
 
+  globalSetup: require.resolve("./fixtures/uiGlobalSetUp"),
   /* Configure projects for major browsers */
   projects: [
     {

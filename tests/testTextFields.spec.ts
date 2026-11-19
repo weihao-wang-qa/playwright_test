@@ -1,4 +1,4 @@
-import { test } from "../fixtures/uiFixtures";
+import { test } from "../fixtures/fixtures";
 import { PageManager } from "../pages/pageManager";
 import type { EmailTestData } from "../data/dataType";
 import emailTestData from "../data/textFields.json";
@@ -7,8 +7,8 @@ const emailData: EmailTestData[] = emailTestData;
 
 test.describe("Email Validation Tests", () => {
   emailData.forEach(({ email, expected }) => {
-    test(`should validate email ${email}`, async ({ loggedInPage }) => {
-      const pm = new PageManager(loggedInPage);
+    test(`should validate email ${email}`, async ({ page }) => {
+      const pm = new PageManager(page);
       await test.step("Navigate to TextFields", async () => {
         await pm.navigatePage.gotoTextFields();
       });

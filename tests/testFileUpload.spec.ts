@@ -1,8 +1,8 @@
-import { test } from "../fixtures/uiFixtures";
+import { test } from "../fixtures/fixtures";
 import { PageManager } from "../pages/pageManager";
 
-test(`UploadFile CHeck`, async ({ loggedInPage }) => {
-  const pm = new PageManager(loggedInPage);
+test(`UploadFile CHeck`, async ({ page }) => {
+  const pm = new PageManager(page);
   await test.step("Navigate to UploadFile", async () => {
     await pm.navigatePage.gotoFileUpload();
   });
