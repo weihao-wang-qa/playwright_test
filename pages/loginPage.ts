@@ -10,7 +10,14 @@ export class LoginPage extends BasePage {
 
   async login(email: string, password: string) {
     await this.navigateTo("/login");
-    await this.fill(this.getByPlaceHolder("you@example.com"), email);
+    const emailInput = this.getByPlaceHolder("you@example.com");
+
+    await emailInput.waitFor({
+      state: "visible",
+      timeout: 30000,
+    });
+
+    await this.fill(emailInput, email);
     await this.fill(this.getByPlaceHolder("Enter your password"), password);
     await this.click(this.getByRole("button", "Sign in"));
     await this.click(this.getByTestId("app-logo-upex"));

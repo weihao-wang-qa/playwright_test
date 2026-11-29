@@ -469,7 +469,10 @@ export class BasePage {
     url: Parameters<Page["goto"]>[0],
     options?: Parameters<Page["goto"]>[1],
   ): ReturnType<Page["goto"]> {
-    return this.page.goto(url, options);
+    return this.page.goto(url, {
+      ...options,
+      waitUntil: "domcontentloaded",
+    });
   }
 
   // 页面刷新
