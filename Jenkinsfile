@@ -11,6 +11,10 @@ pipeline {
         buildDiscarder(logRotator(numToKeepStr: '20', artifactNumToKeepStr: '10'))
     }
 
+    triggers {
+        cron('*/30 * * * *')
+    }
+
     // TEST_EMAIL is a build parameter. TEST_PASSWORD stays in Jenkins Credentials.
     parameters {
         string(
@@ -121,7 +125,7 @@ pipeline {
                           -v "$WORKSPACE/.ci-secrets:/run/secrets:ro" \
                           -v "$WORKSPACE/artifacts:/artifacts" \
                           "$IMAGE_NAME" \
-                          sh -c 'set -eu; mkdir -p /app/.auth; cp /run/secrets/apiUser.json /app/.auth/apiUser.json; npx playwright test tests/testToolTips.spec.ts tests/testNewPage.spec.ts'
+                          sh -c 'set -eu; mkdir -p /app/.auth; cp /run/secrets/apiUser.json /app/.auth/apiUser.json; npx playwright test'
                     '''
                 }
             }
