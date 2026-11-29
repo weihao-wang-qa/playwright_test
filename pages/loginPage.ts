@@ -12,12 +12,17 @@ export class LoginPage extends BasePage {
     await this.navigateTo("/login");
     const emailInput = this.getByPlaceHolder("you@example.com");
 
-    await emailInput.waitFor({
-      state: "visible",
-      timeout: 30000,
+    console.log("Visible:", await emailInput.isVisible());
+    console.log("Enabled:", await emailInput.isEnabled());
+    console.log("Editable:", await emailInput.isEditable());
+
+    console.log("Before fill:", await emailInput.inputValue());
+
+    await emailInput.fill(email, {
+      timeout: 10000,
     });
 
-    await this.fill(emailInput, email);
+    console.log("After fill:", await emailInput.inputValue());
     await this.fill(this.getByPlaceHolder("Enter your password"), password);
     await this.click(this.getByRole("button", "Sign in"));
     await this.click(this.getByTestId("app-logo-upex"));
