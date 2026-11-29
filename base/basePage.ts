@@ -410,12 +410,16 @@ export class BasePage {
 
   async waitForNewPage(action: () => Promise<void>): Promise<Page> {
     //浏览器新窗口
-    const [newpage] = await Promise.all([
-      this.page.waitForEvent("popup"),
+    const [newPage] = await Promise.all([
+      this.page.waitForEvent("popup", {
+        timeout: 15000,
+      }),
       action(),
     ]);
-    await newpage.waitForLoadState();
-    return newpage;
+    await newPage.waitForLoadState("domcontentloaded", {
+      timeout: 15000,
+    });
+    return newPage;
   }
 
   //弹窗操作
@@ -490,7 +494,10 @@ export class BasePage {
     url: Parameters<Page["waitForURL"]>[0],
     options?: Parameters<Page["waitForURL"]>[1],
   ): ReturnType<Page["waitForURL"]> {
-    return this.page.waitForURL(url, options);
+    return this.page.waitForURL(url, {
+      waitUntil: "domcontentloaded",
+      ...options,
+    });
   }
 
   // 等待接口响应

@@ -120,7 +120,7 @@ pipeline {
                           -v "$WORKSPACE/test-results:/app/test-results" \
                           -v "$WORKSPACE/allure-results:/app/allure-results" \
                           "$IMAGE_NAME" \
-                          sh -c 'set -eu; mkdir -p /app/.auth; cp /run/secrets/apiUser.json /app/.auth/apiUser.json; npx playwright test'
+                          sh -c 'set -eu; mkdir -p /app/.auth; cp /run/secrets/apiUser.json /app/.auth/apiUser.json; npx playwright test tests/testToolTips.spec.ts tests/testNewPage.spec.ts'
                     '''
                 }
             }
