@@ -17,12 +17,12 @@ pipeline {
             name: 'TEST_EMAIL',
             defaultValue: 'testuser@upex.dev',
             description: 'UI test account email.'
-        ),
+        )
         string(
             name: 'ADMIN_EMAIL',
             defaultValue: 'koori@test.com',
             description: 'Default API administrator account email.'
-        ),
+        )
         string(
             name: 'USER2_EMAIL',
             defaultValue: 'koori1@text.com',
