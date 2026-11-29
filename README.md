@@ -105,11 +105,14 @@ Windows PowerShell 可使用 `${PWD}` 替代 `$(pwd)`。
 
 ## CI/CD
 
-`Jenkinsfile` 是 Linux Jenkins agent 的起始模板。它需要三个 Jenkins Username/Password 类型凭据：
+The pipeline runs on the Jenkins agent labelled `qa-agent`. `TEST_EMAIL` is a
+build parameter (default: `testuser@upex.dev`), while `TEST_PASSWORD` must be
+a Jenkins **Secret text** credential with ID `TEST_PASSWORD`.
 
-- `upex-ui-login`
-- `conduit-admin`
-- `conduit-user2`
+API 用例的 `ADMIN_EMAIL`、`USER2_EMAIL` 是 Jenkins 构建参数；对应密码必须创建为 Jenkins Secret text 凭据：
+
+- `ADMIN_PASSWORD`
+- `USER2_PASSWORD`
 
 Pipeline 会在工作区临时创建 API 账号 JSON、运行 Docker 测试并归档 `playwright-report`、`test-results` 与 `allure-results`。请按实际 Jenkins Credential ID 和账号需求调整。
 

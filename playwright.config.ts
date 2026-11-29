@@ -28,6 +28,7 @@ export default defineConfig<TestOptions>({
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: [
     ["list"],
+    ["junit", { outputFile: "test-results/junit.xml" }],
     [
       "allure-playwright",
       {
