@@ -1,7 +1,7 @@
 import { test } from "../fixtures/fixtures";
 import { PageManager } from "../pages/pageManager";
 import type { DropdownMenuData } from "../data/dataType";
-import dropdownData from "../data/dropDownMenu.json";
+import dropdownData from "../data/dropdownMenu.json";
 
 const fruitOptions = dropdownData satisfies DropdownMenuData[];
 
