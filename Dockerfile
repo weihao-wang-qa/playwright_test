@@ -18,12 +18,16 @@ COPY tests ./tests
 COPY utils ./utils
 COPY playwright.config.ts tsconfig.json ./
 
-# Jenkins runs the container as the agent UID. Prepare the runtime-only
-# directories that Playwright global setup and the logger need to write.
+# Jenkins runs the container with UID 1001 and GID 981. Make the application
+# tree, including runtime-only authentication and log directories, writable by
+# that account without relying on world-writable permissions.
 RUN mkdir -p /app/.auth /app/logs \
-    && chmod 777 /app/.auth /app/logs
+    && chown -R 1001:981 /app \
+    && chmod -R u+rwX /app
 
 ENV CI=true
+
+USER 1001:981
 
 # 运行时通过环境变量提供 TEST_EMAIL / TEST_PASSWORD，
 # 并将 .auth/apiUser.json 挂载到 /app/.auth/apiUser.json。

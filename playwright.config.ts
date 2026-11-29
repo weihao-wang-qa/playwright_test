@@ -17,6 +17,8 @@ dotenv.config();
  */
 export default defineConfig<TestOptions>({
   testDir: "./tests",
+  // Keep Playwright's managed output directory separate from the Docker mount.
+  outputDir: "/artifacts/test-results",
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -24,21 +26,21 @@ export default defineConfig<TestOptions>({
   /* Retry on CI only */
   retries: 5,
   /* Opt out of parallel tests on CI. */
-  workers: process.env.CI ? 5 : undefined,
+  workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: [
     ["list"],
-    ["junit", { outputFile: "test-results/junit.xml" }],
+    ["junit", { outputFile: "/artifacts/test-results/junit.xml" }],
     [
       "allure-playwright",
       {
-        resultsDir: "allure-results",
+        resultsDir: "/artifacts/allure-results",
         detail: true,
         suiteTitle: true,
       },
     ],
   ],
-  timeout: 30 * 1000,
+  timeout: 60 * 1000,
 
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {

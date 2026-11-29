@@ -100,7 +100,9 @@ pipeline {
 
                         # apiUser.json is needed only for the API fixtures. It is mounted
                         # read-only and copied into the disposable Playwright container.
-                        mkdir -p .ci-secrets playwright-report test-results allure-results
+                        # Mount only the artifacts parent directory. Playwright can then
+                        # safely remove and recreate its own outputDir below /artifacts.
+                        mkdir -p .ci-secrets artifacts
                         node -e '
                             const fs = require("fs");
                             const users = {
@@ -117,9 +119,7 @@ pipeline {
                           -e TEST_EMAIL \
                           -e TEST_PASSWORD \
                           -v "$WORKSPACE/.ci-secrets:/run/secrets:ro" \
-                          -v "$WORKSPACE/playwright-report:/app/playwright-report" \
-                          -v "$WORKSPACE/test-results:/app/test-results" \
-                          -v "$WORKSPACE/allure-results:/app/allure-results" \
+                          -v "$WORKSPACE/artifacts:/artifacts" \
                           "$IMAGE_NAME" \
                           sh -c 'set -eu; mkdir -p /app/.auth; cp /run/secrets/apiUser.json /app/.auth/apiUser.json; npx playwright test tests/testToolTips.spec.ts tests/testNewPage.spec.ts'
                     '''
@@ -130,15 +130,15 @@ pipeline {
 
     post {
         always {
-            junit allowEmptyResults: true, testResults: 'test-results/**/*.xml'
+            junit allowEmptyResults: true, testResults: 'artifacts/test-results/**/*.xml'
             // Requires the Jenkins Allure plugin and a configured Allure command-line tool.
             script {
-                if (fileExists('allure-results')) {
+                if (fileExists('artifacts/allure-results')) {
                     allure includeProperties: false,
-                           results: [[path: 'allure-results']]
+                           results: [[path: 'artifacts/allure-results']]
                 }
             }
-            archiveArtifacts artifacts: 'playwright-report/**,test-results/**,allure-results/**', allowEmptyArchive: true
+            archiveArtifacts artifacts: 'artifacts/**', allowEmptyArchive: true
             // The secret is temporary; reports remain available as Jenkins artifacts.
             sh 'rm -rf .ci-secrets'
         }
