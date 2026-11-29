@@ -112,6 +112,7 @@ pipeline {
 
                         # --rm removes the one-off container after either a pass or failure.
                         docker run --rm --ipc=host \
+                          --user "$(id -u):$(id -g)" \
                           -e HOME=/tmp \
                           -e TEST_EMAIL \
                           -e TEST_PASSWORD \
